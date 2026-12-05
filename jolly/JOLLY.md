@@ -6,7 +6,7 @@ Stato: PRONTO (materiale finito, non programmato), PROGRAMMATO (già su Metricoo
 NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora giusta: vidiq_video_upload (url = videoUrl; dà uploadId e videoUrl), poi vidiq_social_post_draft_create (INSTAGRAM, platformAccountId 30100324122892588, publishAt nel futuro con fuso, text = caption, media = video, ready true), poi vidiq_social_post_publish con postId e ultima revision. Verifica con vidiq_social_post_list.
 
 ## PRONTI / PROGRAMMATI
-- Reel "La leva" | PRONTO | canale vidIQ (reel) | videoUrl https://assets.vidiq.com/compositions/4d34930b-94d5-49f0-8e72-e4b5a5a275af/nbnn91x2h9hupav9fxuup1tq.mp4 (se non risponde: vidiq_job_poll mcpJobId job_c7d35c76-7dc9-459a-a074-54c387f1916e) | caption esatta nel prompt del task trig_016A3Ji1w6A1bDJdJNamy2Go (disattivato il 5/12; il testo della caption è copiato in jolly/leva-caption.txt)
+- Reel "La leva" (versione statica: a Luigi non piace ma lo pubblichiamo comunque; i prossimi reel seguono jolly/STILE-REEL.md) | PRONTO | canale vidIQ (reel) | videoUrl https://assets.vidiq.com/compositions/4d34930b-94d5-49f0-8e72-e4b5a5a275af/nbnn91x2h9hupav9fxuup1tq.mp4 (se non risponde: vidiq_job_poll mcpJobId job_c7d35c76-7dc9-459a-a074-54c387f1916e) | caption esatta nel prompt del task trig_016A3Ji1w6A1bDJdJNamy2Go (disattivato il 5/12; il testo della caption è copiato in jolly/leva-caption.txt)
 - Carosello "Pianificazione finanziaria" | PROGRAMMATO Metricool lun 7/12 10:00 | spostabile
 - Carosello "Budgeting" | PROGRAMMATO Metricool mar 8/12 18:30 | spostabile
 - Carosello "Conto deposito vs ETF monetari" | PROGRAMMATO Metricool gio 10/12 18:30 | spostabile (dati controllati il 3/12/2026: se slitta di più di 10 giorni, ricontrollare tassi €STR/BCE)
