@@ -1,0 +1,29 @@
+# Riserva JOLLY di @pillolediwallstreet
+Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 5/12/2026.
+Stato: PRONTO (materiale finito, non programmato), PROGRAMMATO (già su Metricool/vidIQ, ma spostabile se arriva una notizia), DA PREPARARE, USATO.
+
+## PRONTI / PROGRAMMATI
+- Reel "La leva" | PRONTO | canale vidIQ (reel) | videoUrl https://assets.vidiq.com/compositions/4d34930b-94d5-49f0-8e72-e4b5a5a275af/nbnn91x2h9hupav9fxuup1tq.mp4 (se non risponde: vidiq_job_poll mcpJobId job_c7d35c76-7dc9-459a-a074-54c387f1916e) | caption esatta nel prompt del task trig_016A3Ji1w6A1bDJdJNamy2Go (disattivato il 5/12; il testo della caption è copiato in jolly/leva-caption.txt)
+- Carosello "Pianificazione finanziaria" | PROGRAMMATO Metricool lun 7/12 10:00 | spostabile
+- Carosello "Budgeting" | PROGRAMMATO Metricool mar 8/12 18:30 | spostabile
+- Carosello "Conto deposito vs ETF monetari" | PROGRAMMATO Metricool gio 10/12 18:30 | spostabile (dati controllati il 3/12/2026: se slitta di più di 10 giorni, ricontrollare tassi €STR/BCE)
+
+## DA PREPARARE (in quest'ordine, 2-3 alla volta, dal task del lunedì/giovedì)
+1. Previdenza complementare (vecchio 18/06/2024; ricontrolla deduzione 5.164,57 €, 20% sui rendimenti, prestazioni 15%→9%)
+2. PIC vs PAC (vecchio 09/09/2024; aggiungi esempio numerico)
+3. Interesse composto "Inizia presto" (vecchio 16/06/2024)
+4. Regola 50/30/20 rifatta (vecchio 13/08/2024; Warren 2005 verificata in 2 fonti)
+5. Come scegliere il broker (senza raccomandare un broker, senza promo)
+6. Ribilanciamento del portafoglio (backtest non fonte: non riusarlo)
+7. Le tasse sugli investimenti in Italia (solo fonti ufficiali, data)
+8. Cosa insegna Malkiel (A spasso per Wall Street, nessuna citazione lunga)
+9. Diversificazione: perché non bastano più titoli
+10. Inflazione e tassi di interesse (vecchio 30/10/2024; ricontrolla dati; il carosello sull'inflazione di Istat esce il 6/12, non duplicarlo)
+11. Apple Intelligence aggiornato (solo se c'è ancora attualità)
+12. Secondo reel sul reset giornaliero degli ETF a leva
+
+## CON FINESTRA (non sono jolly liberi)
+- Stagione degli utili: solo tra il 12/01 e il 30/01/2027
+
+## USATI
+(nessuno ancora tramite il sistema jolly)
