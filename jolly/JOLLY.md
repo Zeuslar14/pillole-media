@@ -24,9 +24,13 @@ NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora
 10. Inflazione e tassi di interesse (vecchio 30/10/2024; ricontrolla dati; il carosello sull'inflazione di Istat esce il 6/12, non duplicarlo)
 11. Apple Intelligence aggiornato (solo se c'è ancora attualità)
 12. Secondo reel sul reset giornaliero degli ETF a leva
+13. Oro e Bitcoin: ha senso tenere un bene che non produce reddito? (idea di Luigi, 6/12/2026). Angolo: azioni = utili e dividendi, obbligazioni = cedole, oro e Bitcoin = nessun flusso, il rendimento dipende solo dal prezzo a cui li rivendi. Pro e contro in modo equilibrato (diversificazione, riserva di valore, volatilità, costi di custodia, drawdown storici), nessun consiglio. Dati (rendimenti e cali massimi) solo con date e in 2 fonti.
 
 ## CON FINESTRA (non sono jolly liberi)
 - Stagione degli utili: solo tra il 12/01 e il 30/01/2027
 
 ## USATI
 (nessuno ancora tramite il sistema jolly)
+
+## IDEE IN ATTESA (non partire senza il via di Luigi)
+- Serie quiz in stile Salesforce (reel senza voce, domanda + 3 risposte + conto alla rovescia + rivelazione). Due filoni: 'PERCHÉ?' per le notizie (titolo che scende dopo utili buoni, ecc.) e 'QUANTO?' per i calcoli evergreen (-50% poi +50% = 75; 1.000 € fermi con inflazione 5,5% = circa 948; interesse composto; leva 10 e -10%; mito o realtà). Costruzione locale, 0 crediti. Luigi (6/12): tenerlo a mente per altri casi, non partire ora.
