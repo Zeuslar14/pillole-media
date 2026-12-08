@@ -8,8 +8,8 @@ NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora
 ## PRONTI / PROGRAMMATI
 - Reel "La leva" (versione statica: a Luigi non piace ma lo pubblichiamo comunque; i prossimi reel seguono jolly/STILE-REEL.md) | PRONTO | canale vidIQ (reel) | videoUrl https://assets.vidiq.com/compositions/4d34930b-94d5-49f0-8e72-e4b5a5a275af/nbnn91x2h9hupav9fxuup1tq.mp4 (se non risponde: vidiq_job_poll mcpJobId job_c7d35c76-7dc9-459a-a074-54c387f1916e) | caption esatta nel prompt del task trig_016A3Ji1w6A1bDJdJNamy2Go (disattivato il 5/12; il testo della caption è copiato in jolly/leva-caption.txt)
 - Carosello "Previdenza complementare" (8 slide) | PRONTO | cartella 2026-12/previdenza-complementare/ (slide-01..08.png) | caption jolly/previdenza-caption.txt | dati verificati il 7/12/2026 (se esce dopo il 17/12/2026: ricontrollare tetto 5.300 €, ISC COVIP, scaglioni IRPEF, eventuali decreti attuativi) | rifacimento: cancellare dopo l'uscita il vecchio post https://www.instagram.com/p/C8WwSyXiT0y/
-- Carosello "Pianificazione finanziaria" | PROGRAMMATO Metricool lun 7/12 10:00 | spostabile
-- Carosello "Budgeting" | PROGRAMMATO Metricool mar 8/12 18:30 | spostabile
+- Carosello "Pianificazione finanziaria" | PROGRAMMATO Metricool mer 9/12 10:00 | spostabile
+- Carosello "Budgeting" | PROGRAMMATO Metricool ven 11/12 18:30 | spostabile (spostato l'8/12 per la notizia Tesla)
 - Carosello "Conto deposito vs ETF monetari" | PROGRAMMATO Metricool gio 10/12 18:30 | spostabile (dati controllati il 3/12/2026: se slitta di più di 10 giorni, ricontrollare tassi €STR/BCE)
 
 ## DA PREPARARE (in quest'ordine, 2-3 alla volta, dal task del lunedì/giovedì)
