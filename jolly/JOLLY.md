@@ -10,7 +10,7 @@ NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora
 - Carosello "Previdenza complementare" (8 slide) | PRONTO | cartella 2026-12/previdenza-complementare/ (slide-01..08.png) | caption jolly/previdenza-caption.txt | dati verificati il 7/12/2026 (se esce dopo il 17/12/2026: ricontrollare tetto 5.300 €, ISC COVIP, scaglioni IRPEF, eventuali decreti attuativi) | rifacimento: cancellare dopo l'uscita il vecchio post https://www.instagram.com/p/C8WwSyXiT0y/
 - Carosello "Pianificazione finanziaria" | PROGRAMMATO Metricool mer 9/12 10:00 | spostabile
 - Carosello "Budgeting" | PROGRAMMATO Metricool ven 11/12 18:30 | spostabile (spostato l'8/12 per la notizia Tesla)
-- Carosello "Conto deposito vs ETF monetari" | PROGRAMMATO Metricool gio 10/12 18:30 | spostabile (dati controllati il 3/12/2026: se slitta di più di 10 giorni, ricontrollare tassi €STR/BCE)
+- Carosello "Conto deposito vs ETF monetari" | PROGRAMMATO Metricool dom 13/12 18:30 | spostabile (spostato il 10/12 per la notizia Fed; dati controllati il 3/12/2026: se slitta di più di 10 giorni, ricontrollare tassi €STR/BCE)
 
 ## DA PREPARARE (in quest'ordine, 2-3 alla volta, dal task del lunedì/giovedì)
 2. PIC vs PAC (vecchio 09/09/2024; aggiungi esempio numerico)
