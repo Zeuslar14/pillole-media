@@ -1,5 +1,5 @@
 # Riserva JOLLY di @pillolediwallstreet
-Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 10/12/2026.
+Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 13/12/2026 (riserva: 3 jolly PRONTI, nessuno da preparare).
 Stato: PRONTO (materiale finito, non programmato), PROGRAMMATO (già su Metricool/vidIQ, ma spostabile se arriva una notizia), DA PREPARARE, USATO.
 
 ## COME SI PUBBLICA UN REEL JOLLY (importante)
@@ -11,6 +11,9 @@ NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora
 - Carosello "PIC vs PAC" (8 slide) | PRONTO | cartella 2026-12/pic-vs-pac/ (slide-01..08.png) | caption jolly/pic-pac-caption.txt | hook alternativi jolly/pic-pac-hook.txt | dati verificati il 10/12/2026 (studi Vanguard 2023 e Northwestern Mutual; se esce dopo il 20/12/2026: ricontrollare che le due fonti siano invariate) | rifacimento del post del 09/09/2024
 - Carosello "Budgeting" | PROGRAMMATO Metricool lun 14/12 18:30 | spostabile (spostato il 10/12: la settimana 7-13/12 era già a 5 post con le notizie)
 - Carosello "Conto deposito vs ETF monetari" | IN BOZZA su Metricool (draft, non esce) dal 10/12 | da AGGIORNARE dopo la riunione BCE del 17/12 (tassi €STR e BCE nel testo e nelle slide sono del 3/12) e poi trattare come PRONTO; Metricool id 461990899 uuid -5354006260370879068
+
+## POST A DATA FISSA GIÀ PROGRAMMATI (non jolly)
+- Carosello "Rally di Natale" (7 slide, 2026-12/rally-di-natale/) | PROGRAMMATO Metricool lun 21/12 18:30 | id 465998260 uuid 8596488195737927937 | dati verificati il 13/12/2026 (LPL, CME 20/12/2024, Wikipedia/Almanac, NYSE); il risultato reale va nel post del 31/12 o nel recap del 2/01
 
 ## DA PREPARARE (in quest'ordine, 2-3 alla volta, dal task del lunedì/giovedì)
 3. Interesse composto "Inizia presto" (vecchio 16/06/2024)
