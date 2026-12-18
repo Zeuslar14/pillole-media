@@ -1,5 +1,5 @@
 # Riserva JOLLY di @pillolediwallstreet
-Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 18/12/2026 (riserva: 3 jolly PRONTI; da preparare dal punto 3).
+Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 18/12/2026 (riserva: 3 jolly PRONTI; da preparare dal punto 3; aggiunto il 14 - fondo di emergenza).
 Stato: PRONTO (materiale finito, non programmato), PROGRAMMATO (già su Metricool/vidIQ, ma spostabile se arriva una notizia), DA PREPARARE, USATO.
 
 ## COME SI PUBBLICA UN REEL JOLLY (importante)
@@ -25,6 +25,7 @@ NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora
 11. Apple Intelligence aggiornato (solo se c'è ancora attualità)
 12. Secondo reel sul reset giornaliero degli ETF a leva
 13. Oro e Bitcoin: ha senso tenere un bene che non produce reddito? (idea di Luigi, 6/12/2026). Angolo: azioni = utili e dividendi, obbligazioni = cedole, oro e Bitcoin = nessun flusso, il rendimento dipende solo dal prezzo a cui li rivendi. Pro e contro in modo equilibrato (diversificazione, riserva di valore, volatilità, costi di custodia, drawdown storici), nessun consiglio. Dati (rendimenti e cali massimi) solo con date e in 2 fonti.
+14. Fondo di emergenza rifatto (rifacimento di un vecchio post generico senza dati: quante mensilità di spese, dove tenerlo — conto deposito/liquidità, non investito —, perché prima del PAC). Dati con fonte se citi un numero di mensilità consigliato, altrimenti solo logica.
 
 ## CON FINESTRA (non sono jolly liberi)
 - Stagione degli utili: solo tra il 12/01 e il 30/01/2027
