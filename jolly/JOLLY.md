@@ -1,16 +1,17 @@
 # Riserva JOLLY di @pillolediwallstreet
-Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 17/12/2026 (riserva: 2 jolly PRONTI + 1 in bozza; da preparare dal punto 3).
+Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 18/12/2026 (riserva: 3 jolly PRONTI; da preparare dal punto 3).
 Stato: PRONTO (materiale finito, non programmato), PROGRAMMATO (già su Metricool/vidIQ, ma spostabile se arriva una notizia), DA PREPARARE, USATO.
 
 ## COME SI PUBBLICA UN REEL JOLLY (importante)
 NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora giusta: vidiq_video_upload (url = videoUrl; dà uploadId e videoUrl), poi vidiq_social_post_draft_create (INSTAGRAM, platformAccountId 30100324122892588, publishAt nel futuro con fuso, text = caption, media = video, ready true), poi vidiq_social_post_publish con postId e ultima revision. Verifica con vidiq_social_post_list.
 
 ## PRONTI / PROGRAMMATI
-- Carosello "Previdenza complementare" (8 slide) | PRONTO | cartella 2026-12/previdenza-complementare/ (slide-01..08.png) | caption jolly/previdenza-caption.txt | dati verificati il 7/12/2026 (se esce dopo il 17/12/2026: ricontrollare tetto 5.300 €, ISC COVIP, scaglioni IRPEF, eventuali decreti attuativi) | rifacimento: cancellare dopo l'uscita il vecchio post https://www.instagram.com/p/C8WwSyXiT0y/
+- Carosello "Previdenza complementare" (8 slide) | PRONTO | cartella 2026-12/previdenza-complementare/ (slide-01..08.png) | caption jolly/previdenza-caption.txt | dati verificati il 7/12/2026, ricontrollati il 18/12/2026 (tetto 5.300 € confermato; ISC COVIP Relazione 2025 invariati; manovra 2027 ancora in iter: estende il 33% fino a 55.000 € solo per il 2027, la caption resta corretta; se esce dopo il 28/12/2026 ricontrollare l'esito della manovra) | rifacimento: cancellare dopo l'uscita il vecchio post https://www.instagram.com/p/C8WwSyXiT0y/
 - Carosello "PIC vs PAC" (8 slide) | PRONTO | cartella 2026-12/pic-vs-pac/ (slide-01..08.png) | caption jolly/pic-pac-caption.txt | hook alternativi jolly/pic-pac-hook.txt | dati verificati il 10/12/2026 (studi Vanguard 2023 e Northwestern Mutual; se esce dopo il 20/12/2026: ricontrollare che le due fonti siano invariate) | rifacimento del post del 09/09/2024
-- Carosello "Conto deposito vs ETF monetari" | IN BOZZA su Metricool (draft, non esce) dal 10/12 | da AGGIORNARE dopo la riunione BCE del 17/12 (tassi €STR e BCE nel testo e nelle slide sono del 3/12) e poi trattare come PRONTO; Metricool id 461990899 uuid -5354006260370879068
+- Carosello "Conto deposito vs ETF monetari" (8 slide) | PRONTO, salvato come BOZZA su Metricool (draft true, data segnaposto 28/12 18:30: lo scouting la sposta e toglie il draft) | id {ID} uuid -5354006260370879068 | cartella 2026-12/conto-deposito-etf/ | caption jolly/conto-deposito-caption.txt | aggiornato il 18/12/2026 dopo la BCE del 17/12 (depositi 2,75%, €STR circa 2,44% a dicembre); tolti STEP, slide ISIN (non riverificabili oggi) e CTA in vecchio stile; caption riscritta secondo REGOLE.md | se esce dopo il 28/12/2026: ricontrollare €STR (il rialzo BCE è in vigore da fine dicembre)
 
 ## POST A DATA FISSA GIÀ PROGRAMMATI (non jolly)
+- Carosello BCE (8 slide, 2026-12/bce/) | PROGRAMMATO Metricool ven 18/12 18:30 | completato il 18/12/2026 mattina con l'esito del 17/12 (slide 1, 6, 7 e caption; tassi verificati su ANSA, Sky TG24, Investing.com/OraFinanza) e tolto il draft | id 474089225 uuid -3886925959494810428
 - Carosello "Rally di Natale" (7 slide, 2026-12/rally-di-natale/) | PROGRAMMATO Metricool lun 21/12 18:30 | id 465998260 uuid 8596488195737927937 | dati verificati il 13/12/2026 (LPL, CME 20/12/2024, Wikipedia/Almanac, NYSE); il risultato reale va nel post del 31/12 o nel recap del 2/01
 
 ## DA PREPARARE (in quest'ordine, 2-3 alla volta, dal task del lunedì/giovedì)
