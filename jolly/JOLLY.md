@@ -30,12 +30,25 @@ NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora
 
 ## SPUNTI da The Italian Leather Sofa (blog di Nicola Protasoni, theitalianleathersofa.com; Luigi 20/12/2026: prendere spunto per alcuni post)
 Regole: è solo ispirazione di tema e angolo. Il blog è in inglese, scrive di portafogli e di sé: niente copia di testi, esempi o portafoglio modello (suonerebbe come consiglio), niente citazioni lunghe. Ogni cifra va verificata in 2 fonti indipendenti, il blog non conta come fonte. Riscrivi in italiano, voce editoriale, esempi numerici nostri. Riguarda il blog ogni tanto per nuovi spunti e aggiungili qui.
+ALTRO BLOG DA CUI PRENDERE SPUNTO (Luigi 20/12/2026): il blog di Mr. Rip (Rip, investitore passivo italiano, ospite di Nicola Protasoni). Stesse identiche regole: solo ispirazione di tema e angolo, niente copia, niente citazioni lunghe, dati verificati in 2 fonti indipendenti. URL ufficiale non confermato: cercalo con WebSearch ("Mr Rip blog") e scrivilo qui appena sicuro; NON usare investitorecomune.it (è il blog di Simone, un'altra persona). Se non lo trovi, dillo a Luigi e chiedi il link.
 17. Il rischio non è la leva, è la concentrazione (spunto dal post sulla leva): perché un indice concentrato in pochi titoli può fare più male di uno strumento a leva ben capito. Si collega al reel "La leva" (17/12) e al post sull'S&P 500 equal weight (24/11/2026), da non ripetere. Dati con date e 2 fonti.
 18. Bias cognitivi e home bias dell'investitore italiano: quanto pesa l'Italia nei portafogli degli italiani rispetto al peso del mercato italiano nel mondo (fonti: Banca d'Italia, Consob, indici MSCI con data). Nessun consiglio.
-19. Quiz "il tuo intuito sbaglia" (spunto dal post sul quiz sull'intuito): 3-4 domande con numeri (es. -50% poi +50%, percentuali di rialzo e ribasso). Fa parte della serie quiz in IDEE IN ATTESA: non partire senza il via di Luigi.
+19. Quiz "il tuo intuito sbaglia" (spunto dal post sul quiz sull'intuito): 3-4 domande con numeri (es. -50% poi +50%, percentuali di rialzo e ribasso). Fa parte della serie quiz: via di Luigi il 20/12/2026, vedi QUIZ IN CANTIERE.
 20. Catturare il rialzo ma non tutto il ribasso (spunto sul portafoglio 75/50): l'asimmetria tra perdite e recuperi, esempi con numeri, cosa significa "upside/downside capture". Solo spiegazione, nessun portafoglio proposto.
 21. Copertura valutaria negli ETF azionari per un investitore in euro: cosa cambia con e senza hedging, costi, esempio con date e 2 fonti. Nessun prodotto consigliato.
 22. P2P lending e piattaforme: perché il rendimento alto ha un rischio di piattaforma (casi reali verificati, fonti ufficiali, Consob/Banca d'Italia). Nessun nome di piattaforma senza fatto verificato.
+
+## QUIZ IN CANTIERE (via di Luigi 20/12/2026: "metti in cantiere qualche quiz, l'ultimo è andato benissimo")
+Formato: reel quiz in stile Salesforce (6/12/2026, file 2026-12/reels/quiz-salesforce/quiz_salesforce.mp4): domanda, 3 risposte, conto alla rovescia, rivelazione con il calcolo. Rispetta jolly/STILE-REEL.md (dinamico, un cambio ogni 1-2 s, palette nostra, costruzione locale con PIL + ffmpeg, 0 crediti, effetti sonori sincronizzati; niente grafica copiata). Prima di costruire scrivi lo script e mandalo a Luigi nel messaggio (lui vuole vedere gli script); il reel resta PRONTO e non esce finché non serve come jolly. Un quiz ogni 2 giorni vuoti, alternato a un carosello. Pubblicazione come reel jolly (vidIQ, vedi COME SI PUBBLICA UN REEL JOLLY). Dopo il primo che esce, guarda i numeri del profilo e scrivi qui cosa ha funzionato.
+Ogni numero va calcolato con python e riportato nello script; le cifre di mercato, tasse e inflazione hanno fonte e data; gli esempi con cifre di fantasia lo dicono. Mai consigli.
+Filone QUANTO? (calcoli evergreen, si preparano nei giorni vuoti, in quest'ordine):
+Q1. -50% poi +50%: quanto resta di 100 euro? (risposta 75; perché per tornare pari serve +100%)
+Q2. 1.000 euro fermi sul conto con inflazione al 5,5%: quanto compri dopo un anno? (circa 948; dato Istat del 30/11/2026, ricontrolla sul comunicato più recente prima di costruire)
+Q3. Leva 10 e il prezzo scende del 10%: quanto resta dei tuoi soldi? (zero in teoria; ricollegare al reel "La leva" del 17/12 senza ripeterlo)
+Q4. Interesse composto: 200 euro al mese per 20 anni al 5% ipotetico, quanto vale e quanto hai versato? (calcolo python, ipotesi dichiarate)
+Q5. Mito o realtà: "gli ETF a distribuzione rendono di più" (tasse e reinvestimento a parità di rendimento; solo con fonti ufficiali)
+Q6. Valore atteso: 50.000 euro sicuri o una moneta che dà 100.000 o niente? (solo come esercizio di probabilità; spunto da un tema comune nei blog, nessun consiglio)
+Filone PERCHÉ? (notizie): si fa solo quando c'è una notizia forte adatta (titolo che scende dopo utili buoni, crollo senza notizie, ecc.), con 2 fonti e data; esce come post di notizia, non come jolly.
 
 ## CON FINESTRA (non sono jolly liberi)
 - Stagione degli utili: solo tra il 12/01 e il 30/01/2027
@@ -47,4 +60,4 @@ Regole: è solo ispirazione di tema e angolo. Il blog è in inglese, scrive di p
 - Budgeting: pubblicato il 13/12/2026 alle 18:30 (spostato dalla programmazione di lun 14/12; il vecchio post C8ULUr9ixl9 va cancellato da Luigi)
 
 ## IDEE IN ATTESA (non partire senza il via di Luigi)
-- Serie quiz in stile Salesforce (reel senza voce, domanda + 3 risposte + conto alla rovescia + rivelazione). Due filoni: 'PERCHÉ?' per le notizie (titolo che scende dopo utili buoni, ecc.) e 'QUANTO?' per i calcoli evergreen (-50% poi +50% = 75; 1.000 € fermi con inflazione 5,5% = circa 948; interesse composto; leva 10 e -10%; mito o realtà). Costruzione locale, 0 crediti. Luigi (6/12): tenerlo a mente per altri casi, non partire ora.
+- (spostata in cantiere il 20/12/2026, vedi sezione QUIZ IN CANTIERE)
