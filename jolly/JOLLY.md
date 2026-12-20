@@ -46,12 +46,13 @@ ALTRE FONTI DI SPUNTI (Luigi 20/12/2026): il sito italiapersonalfinance.it (wiki
 Formato: reel quiz in stile Salesforce (6/12/2026, file 2026-12/reels/quiz-salesforce/quiz_salesforce.mp4): domanda, 3 risposte, conto alla rovescia, rivelazione con il calcolo. Rispetta jolly/STILE-REEL.md (dinamico, un cambio ogni 1-2 s, palette nostra, costruzione locale con PIL + ffmpeg, 0 crediti, effetti sonori sincronizzati; niente grafica copiata). Prima di costruire scrivi lo script e mandalo a Luigi nel messaggio (lui vuole vedere gli script); il reel resta PRONTO e non esce finché non serve come jolly. Un quiz ogni 2 giorni vuoti, alternato a un carosello. Pubblicazione come reel jolly (vidIQ, vedi COME SI PUBBLICA UN REEL JOLLY). Dopo il primo che esce, guarda i numeri del profilo e scrivi qui cosa ha funzionato.
 Ogni numero va calcolato con python e riportato nello script; le cifre di mercato, tasse e inflazione hanno fonte e data; gli esempi con cifre di fantasia lo dicono. Mai consigli.
 Filone QUANTO? (calcoli evergreen, si preparano nei giorni vuoti, in quest'ordine):
-Q1. -50% poi +50%: quanto resta di 100 euro? (risposta 75; perché per tornare pari serve +100%)
-Q2. 1.000 euro fermi sul conto con inflazione al 5,5%: quanto compri dopo un anno? (circa 948; dato Istat del 30/11/2026, ricontrolla sul comunicato più recente prima di costruire)
-Q3. Leva 10 e il prezzo scende del 10%: quanto resta dei tuoi soldi? (zero in teoria; ricollegare al reel "La leva" del 17/12 senza ripeterlo)
-Q4. Interesse composto: 200 euro al mese per 20 anni al 5% ipotetico, quanto vale e quanto hai versato? (calcolo python, ipotesi dichiarate)
-Q5. Mito o realtà: "gli ETF a distribuzione rendono di più" (tasse e reinvestimento a parità di rendimento; solo con fonti ufficiali)
-Q6. Valore atteso: 50.000 euro sicuri o una moneta che dà 100.000 o niente? (solo come esercizio di probabilità; spunto da un tema comune nei blog, nessun consiglio)
+Ordine deciso dopo la ricerca del 20/12/2026 (dettagli, fonti e numeri in jolly/quiz-ricerca.md; leggilo prima di costruire):
+Q4. Interesse composto: 200 euro al mese per 20 anni, quanto vale e quanto hai versato? (48.000 versati; 82.207 al 5% ipotetico lordo, 65.660 al 3%, 104.185 al 7%; circa 73.300 al 5% dopo il 26% sul guadagno). PRIMO da costruire. Tenerlo separato dal carosello "Inizia presto".
+Q5. Mito o realtà: "gli ETF a distribuzione rendono di più" (diff. solo di tassa rimandata; esempio ipotetico 25.400 contro 26.300). Prima verifica la fiscalità con fonte ufficiale; NON toccare le minusvalenze (fonti in conflitto).
+Q6. Valore atteso e perdite (50.000 sicuri contro 50% di 120.000, e versione con perdite). Fonte primaria Kahneman e Tversky 1979 da verificare.
+Q1. -50% poi +50%: quanto resta di 100 euro? (75). Solo dopo il 15/01/2027: già toccato il 4/12 e il 19/12. Usare i cali veri dell'S&P 500 con seconda fonte.
+Q3. Si fonde con il punto 12: non "leva 10" (già nel reel del 17/12) ma ETF 2x dopo +10% e -10% (indice 99, ETF 96). Serve fonte ufficiale sul reset giornaliero.
+Q2. Inflazione: dato Istat definitivo di novembre = +5,4% (16/12/2026), quindi 1.000 euro = circa 949, non 948. Già nel post del 7/12: aspettare il nuovo dato del 5/01/2027 e cambiare angolo (energia regolamentata +62,8% contro carrello +2,2%).
 Filone PERCHÉ? (notizie): si fa solo quando c'è una notizia forte adatta (titolo che scende dopo utili buoni, crollo senza notizie, ecc.), con 2 fonti e data; esce come post di notizia, non come jolly.
 
 ## CON FINESTRA (non sono jolly liberi)
