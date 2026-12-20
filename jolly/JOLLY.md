@@ -1,20 +1,20 @@
 # Riserva JOLLY di @pillolediwallstreet
-Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 20/12/2026 (aggiunti 15 dichiarativo/amministrato e 16 come investire; riserva: 2 jolly PRONTI (PIC vs PAC e Conto deposito in bozza); da preparare dal punto 3; aggiunto il 14 - fondo di emergenza).
+Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 20/12/2026 dal task jolly: preparato "Interesse composto" (3 jolly PRONTI); prima, sempre il 20/12: aggiunti 15 dichiarativo/amministrato e 16 come investire; riserva: 2 jolly PRONTI (PIC vs PAC e Conto deposito in bozza); da preparare dal punto 3; aggiunto il 14 - fondo di emergenza).
 Stato: PRONTO (materiale finito, non programmato), PROGRAMMATO (già su Metricool/vidIQ, ma spostabile se arriva una notizia), DA PREPARARE, USATO.
 
 ## COME SI PUBBLICA UN REEL JOLLY (importante)
 NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora giusta: vidiq_video_upload (url = videoUrl; dà uploadId e videoUrl), poi vidiq_social_post_draft_create (INSTAGRAM, platformAccountId 30100324122892588, publishAt nel futuro con fuso, text = caption, media = video, ready true), poi vidiq_social_post_publish con postId e ultima revision. Verifica con vidiq_social_post_list.
 
 ## PRONTI / PROGRAMMATI
-- Carosello "PIC vs PAC" (8 slide) | PRONTO | cartella 2026-12/pic-vs-pac/ (slide-01..08.png) | caption jolly/pic-pac-caption.txt | hook alternativi jolly/pic-pac-hook.txt | dati verificati il 10/12/2026 (studi Vanguard 2023 e Northwestern Mutual; se esce dopo il 20/12/2026: ricontrollare che le due fonti siano invariate) | rifacimento del post del 09/09/2024
+- Carosello "PIC vs PAC" (8 slide) | PRONTO | cartella 2026-12/pic-vs-pac/ (slide-01..08.png) | caption jolly/pic-pac-caption.txt | hook alternativi jolly/pic-pac-hook.txt | dati verificati il 10/12/2026 (studi Vanguard 2023 e Northwestern Mutual; ricontrollato il 20/12/2026: studio Vanguard ancora online e invariato; ricontrollare se esce dopo il 30/12/2026) | rifacimento del post del 09/09/2024
 - Carosello "Conto deposito vs ETF monetari" (8 slide) | PRONTO, salvato come BOZZA su Metricool (draft true, data segnaposto 28/12 18:30: lo scouting la sposta e toglie il draft) | id 474092075 uuid -5354006260370879068 | cartella 2026-12/conto-deposito-etf/ | caption jolly/conto-deposito-caption.txt | aggiornato il 18/12/2026 dopo la BCE del 17/12 (depositi 2,75%, €STR circa 2,44% a dicembre); tolti STEP, slide ISIN (non riverificabili oggi) e CTA in vecchio stile; caption riscritta secondo REGOLE.md | se esce dopo il 28/12/2026: ricontrollare €STR (il rialzo BCE è in vigore da fine dicembre)
+- Carosello "Interesse composto: inizia 10 anni prima" (8 slide, PIL) | PRONTO | cartella 2026-12/interesse-composto/ (slide-01..08.png) | caption jolly/interesse-composto-caption.txt | preparato il 20/12/2026: esempi ipotetici calcolati in python (150 €/mese al 5% lordo, capitalizzazione mensile: Anna 25-65 = 229.900 €, Marco 35-65 = 125.400 €, Anna che smette a 35 = 104.500 €; regola del 72; costi 0,3% vs 2%), tasse 26%/12,5% verificate su Agenzia Entrate circ. 19/E 2014 e QuiFinanza | rifacimento del post del 16/06/2024 (vecchio post non riletto: browser non disponibile nel cloud) | numeri Q4 del quiz diversi (200 €/mese 20 anni): se esce prima il quiz, non conflitto | hook alternativi: "Anna ha versato 18.000 € in più. Alla fine ha 104.500 € in più." / "Smette di versare a 35 anni e quasi raggiunge chi versa fino a 65"
 
 ## POST A DATA FISSA GIÀ PROGRAMMATI (non jolly)
 - Carosello BCE (8 slide, 2026-12/bce/) | PROGRAMMATO Metricool ven 18/12 18:30 | completato il 18/12/2026 mattina con l'esito del 17/12 (slide 1, 6, 7 e caption; tassi verificati su ANSA, Sky TG24, Investing.com/OraFinanza) e tolto il draft | id 474089225 uuid -3886925959494810428
 - Carosello "Rally di Natale" (7 slide, 2026-12/rally-di-natale/) | PROGRAMMATO Metricool lun 21/12 18:30 | id 465998260 uuid 8596488195737927937 | dati verificati il 13/12/2026 (LPL, CME 20/12/2024, Wikipedia/Almanac, NYSE); il risultato reale va nel post del 31/12 o nel recap del 2/01
 
 ## DA PREPARARE (in quest'ordine, 2-3 alla volta, dal task del lunedì/giovedì)
-3. Interesse composto "Inizia presto" (vecchio 16/06/2024)
 4. Regola 50/30/20 rifatta (vecchio 13/08/2024; Warren 2005 verificata in 2 fonti)
 5. Come scegliere il broker (senza raccomandare un broker, senza promo)
 6. Ribilanciamento del portafoglio (backtest non fonte: non riusarlo)
