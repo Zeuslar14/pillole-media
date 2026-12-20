@@ -28,6 +28,15 @@ NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora
 15. Regime dichiarativo contro regime amministrato (richiesta Luigi 20/12/2026). Come funzionano le tasse sulle plusvalenze in Italia con i due regimi, chi fa il sostituto d'imposta, minusvalenze compensabili (fino a 4 anni, solo nel dichiarativo), quando conviene sapere la differenza scegliendo un broker. Solo fonti ufficiali (Agenzia delle Entrate) con data, nessun broker raccomandato. Collegato al punto 5 e al 7: se si fa prima il 7, evitare di ripetere gli stessi dati.
 16. Come investire: da dove si parte (richiesta Luigi 20/12/2026). Non ripetere "Pianificazione finanziaria" (9/12/2026): qui il passo dopo, cioè a grandi linee obiettivo e orizzonte, costi, diversificazione, PAC, emozioni. Solo logica ed esempi numerici con date e 2 fonti, nessun prodotto consigliato, nessun consiglio personalizzato.
 
+## SPUNTI da The Italian Leather Sofa (blog di Nicola Protasoni, theitalianleathersofa.com; Luigi 20/12/2026: prendere spunto per alcuni post)
+Regole: è solo ispirazione di tema e angolo. Il blog è in inglese, scrive di portafogli e di sé: niente copia di testi, esempi o portafoglio modello (suonerebbe come consiglio), niente citazioni lunghe. Ogni cifra va verificata in 2 fonti indipendenti, il blog non conta come fonte. Riscrivi in italiano, voce editoriale, esempi numerici nostri. Riguarda il blog ogni tanto per nuovi spunti e aggiungili qui.
+17. Il rischio non è la leva, è la concentrazione (spunto dal post sulla leva): perché un indice concentrato in pochi titoli può fare più male di uno strumento a leva ben capito. Si collega al reel "La leva" (17/12) e al post sull'S&P 500 equal weight (24/11/2026), da non ripetere. Dati con date e 2 fonti.
+18. Bias cognitivi e home bias dell'investitore italiano: quanto pesa l'Italia nei portafogli degli italiani rispetto al peso del mercato italiano nel mondo (fonti: Banca d'Italia, Consob, indici MSCI con data). Nessun consiglio.
+19. Quiz "il tuo intuito sbaglia" (spunto dal post sul quiz sull'intuito): 3-4 domande con numeri (es. -50% poi +50%, percentuali di rialzo e ribasso). Fa parte della serie quiz in IDEE IN ATTESA: non partire senza il via di Luigi.
+20. Catturare il rialzo ma non tutto il ribasso (spunto sul portafoglio 75/50): l'asimmetria tra perdite e recuperi, esempi con numeri, cosa significa "upside/downside capture". Solo spiegazione, nessun portafoglio proposto.
+21. Copertura valutaria negli ETF azionari per un investitore in euro: cosa cambia con e senza hedging, costi, esempio con date e 2 fonti. Nessun prodotto consigliato.
+22. P2P lending e piattaforme: perché il rendimento alto ha un rischio di piattaforma (casi reali verificati, fonti ufficiali, Consob/Banca d'Italia). Nessun nome di piattaforma senza fatto verificato.
+
 ## CON FINESTRA (non sono jolly liberi)
 - Stagione degli utili: solo tra il 12/01 e il 30/01/2027
 
