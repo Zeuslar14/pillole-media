@@ -1,5 +1,5 @@
 # Riserva JOLLY di @pillolediwallstreet
-Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 20/12/2026 (riserva: 2 jolly PRONTI (PIC vs PAC e Conto deposito in bozza); da preparare dal punto 3; aggiunto il 14 - fondo di emergenza).
+Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 20/12/2026 (aggiunti 15 dichiarativo/amministrato e 16 come investire; riserva: 2 jolly PRONTI (PIC vs PAC e Conto deposito in bozza); da preparare dal punto 3; aggiunto il 14 - fondo di emergenza).
 Stato: PRONTO (materiale finito, non programmato), PROGRAMMATO (già su Metricool/vidIQ, ma spostabile se arriva una notizia), DA PREPARARE, USATO.
 
 ## COME SI PUBBLICA UN REEL JOLLY (importante)
@@ -25,6 +25,8 @@ NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora
 12. Secondo reel sul reset giornaliero degli ETF a leva
 13. Oro e Bitcoin: ha senso tenere un bene che non produce reddito? (idea di Luigi, 6/12/2026). Angolo: azioni = utili e dividendi, obbligazioni = cedole, oro e Bitcoin = nessun flusso, il rendimento dipende solo dal prezzo a cui li rivendi. Pro e contro in modo equilibrato (diversificazione, riserva di valore, volatilità, costi di custodia, drawdown storici), nessun consiglio. Dati (rendimenti e cali massimi) solo con date e in 2 fonti.
 14. Fondo di emergenza rifatto (rifacimento di un vecchio post generico senza dati: quante mensilità di spese, dove tenerlo — conto deposito/liquidità, non investito —, perché prima del PAC). Dati con fonte se citi un numero di mensilità consigliato, altrimenti solo logica.
+15. Regime dichiarativo contro regime amministrato (richiesta Luigi 20/12/2026). Come funzionano le tasse sulle plusvalenze in Italia con i due regimi, chi fa il sostituto d'imposta, minusvalenze compensabili (fino a 4 anni, solo nel dichiarativo), quando conviene sapere la differenza scegliendo un broker. Solo fonti ufficiali (Agenzia delle Entrate) con data, nessun broker raccomandato. Collegato al punto 5 e al 7: se si fa prima il 7, evitare di ripetere gli stessi dati.
+16. Come investire: da dove si parte (richiesta Luigi 20/12/2026). Non ripetere "Pianificazione finanziaria" (9/12/2026): qui il passo dopo, cioè a grandi linee obiettivo e orizzonte, costi, diversificazione, PAC, emozioni. Solo logica ed esempi numerici con date e 2 fonti, nessun prodotto consigliato, nessun consiglio personalizzato.
 
 ## CON FINESTRA (non sono jolly liberi)
 - Stagione degli utili: solo tra il 12/01 e il 30/01/2027
