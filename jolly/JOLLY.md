@@ -2,6 +2,10 @@
 Argomenti senza scadenza: escono nei giorni liberi (nessun post a data fissa, nessuna notizia forte). Aggiornato il 20/12/2026 dal task jolly: preparato "Interesse composto" (3 jolly PRONTI); prima, sempre il 20/12: aggiunti 15 dichiarativo/amministrato e 16 come investire; riserva: 2 jolly PRONTI (PIC vs PAC e Conto deposito in bozza); da preparare dal punto 3; aggiunto il 14 - fondo di emergenza).
 Stato: PRONTO (materiale finito, non programmato), PROGRAMMATO (già su Metricool/vidIQ, ma spostabile se arriva una notizia), DA PREPARARE, USATO.
 
+## VERIFICA IL GIORNO DELL'USCITA (Luigi 20/12/2026: "fallo il giorno che esce non ora")
+Non si ricontrolla tutta la riserva in anticipo. Ogni jolly si verifica il giorno in cui esce, prima di programmarlo o, se è già programmato, la mattina stessa (entro le 12:00, con ore di margine sulle 18:30): ricalcolo dei numeri, fonti ancora online e invariate, date e norme ancora in vigore, tassi aggiornati. Se serve una correzione: updateScheduledPost (Metricool) o rifare il reel (vidIQ), poi segna qui la data del controllo e dì a Luigi cosa è cambiato. Se non si riesce a verificare un dato, non esce: si sposta al prossimo slot libero.
+Da ricontrollare al momento dell'uscita: Previdenza complementare (oggi 20/12: Manovra 2027 con fascia 33% fino a 55.000 € non ancora approvata in via definitiva, i testi dicono "regole in vigore a dicembre 2026"; "quasi 26.000 €" in caption, differenza calcolata 25.705 € → meglio "circa 25.700 €"); PIC vs PAC (Vanguard 2023, Northwestern Mutual); Conto deposito (tassi BCE/€STR, garanzia FITD 100.000 €); Interesse composto (aliquote 26%/12,5%).
+
 ## COME SI PUBBLICA UN REEL JOLLY (importante)
 NON usare vidiq_instagram_publish_reel: pubblica subito. Per programmare all'ora giusta: vidiq_video_upload (url = videoUrl; dà uploadId e videoUrl), poi vidiq_social_post_draft_create (INSTAGRAM, platformAccountId 30100324122892588, publishAt nel futuro con fuso, text = caption, media = video, ready true), poi vidiq_social_post_publish con postId e ultima revision. Verifica con vidiq_social_post_list.
 
