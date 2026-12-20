@@ -68,7 +68,7 @@ Filone PERCHÉ? (notizie): si fa solo quando c'è una notizia forte adatta (tito
 ## USATI
 - Pianificazione finanziaria: pubblicato il 9/12/2026
 - Reel "La leva": PROGRAMMATO vidIQ gio 17/12/2026 18:30 (post 1f645b0d-a839-46d7-961e-c502f11c7c38)
-- Carosello "Previdenza complementare" (8 slide, 2026-12/previdenza-complementare/): PROGRAMMATO Metricool dom 20/12/2026 18:30 (id 476747469 uuid 8765458712350640038); il vecchio post https://www.instagram.com/p/C8WwSyXiT0y/ va cancellato da Luigi dopo l'uscita
+- Carosello "Previdenza complementare" (8 slide, 2026-12/previdenza-complementare/): PROGRAMMATO Metricool dom 20/12/2026 18:30 (id 476801023 uuid 8765458712350640038 (caption corretta il 20/12: "circa 25.700 €")); il vecchio post https://www.instagram.com/p/C8WwSyXiT0y/ va cancellato da Luigi dopo l'uscita
 - Budgeting: pubblicato il 13/12/2026 alle 18:30 (spostato dalla programmazione di lun 14/12; il vecchio post C8ULUr9ixl9 va cancellato da Luigi)
 
 ## IDEE IN ATTESA (non partire senza il via di Luigi)
