@@ -85,7 +85,7 @@ for i in range(int(4*FPS)):
 for i in range(int(2*FPS)):
     im,d=base()
     ctext(d,700,"E se parti 10 anni dopo?",84,GOLD)
-    ctext(d,860,"Guarda il carosello",56,WHITE,"Medium")
+    ctext(d,860,"Il conto cambia parecchio.",56,WHITE,"Medium")
     ctext(d,1100,"Esempio ipotetico, tasse escluse.",40,GREY,"Medium")
     ctext(d,1170,"Contenuto educativo, non è consulenza finanziaria.",34,GREY,"Medium")
     frames.append(im)
