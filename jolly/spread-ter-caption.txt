@@ -1,0 +1,13 @@
+Due ETF. Uno ha un TER dello 0,07%, l'altro dello 0,20%. Il primo sembra già aver vinto.
+
+Poi guardi lo spread, la distanza tra il prezzo a cui compri e quello a cui vendi. Con 10.000 € e uno spread dello 0,50% sono circa 50 € tra entrata e uscita. Con lo 0,05% sono 5 €.
+
+Dopo un anno, in questo esempio di fantasia, l'ETF "economico" è costato 57 € e l'altro 25. Il rapporto si ribalta intorno ai tre anni e mezzo, perché il TER torna ogni anno e lo spread no.
+
+Quindi il TER conta, e tanto più quanto a lungo tieni il fondo. Solo che da solo non ti dice quanto paghi. Tu lo spread lo guardi prima di premere "compra"?
+
+Fonti: Vanguard, ETF trading best practices (2021); justETF, TER e costo totale (7/7/2023); Finpratico, costi nascosti degli ETF (24/7/2026). Esempi senza commissioni, a prezzi fermi.
+
+⚠️ Contenuto educativo, non è consulenza finanziaria.
+
+#pillolediwallstreet #etf #ter #investire #educazionefinanziaria
