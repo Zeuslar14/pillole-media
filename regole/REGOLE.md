@@ -35,9 +35,9 @@ Sempre obbligatori:
 
 Qualità: prima di pubblicare rileggi slide e caption come un lettore esigente; ogni cifra con fonte e data; se un passaggio è debole o non verificato, toglilo.
 
-## 2. Grafica
-- Canva se ha crediti (create-design Instagram Post Portrait 4:5): stile navy (11,21,48)→(19,41,107), verde #22C55E, rosso #F87171, grigio #94A3B8, pill "PILLOLE DI WALL STREET". Descrivi sempre lo stile da capo e controlla testo italiano e cifre slide per slide; se Canva sbaglia, rifai con PIL.
-- PIL (Liberation Sans Bold/Regular) con gli stessi colori: preferito per cifre e tabelle.
+## 2. Grafica (corretto il 30/12/2026: Canva NON va a crediti, è ad abbonamento — non esiste un controllo "se ha crediti" da fare, ed era la causa per cui Canva è rimasto fermo da inizio dicembre. Usare SEMPRE entrambi, secondo lo split del 30/11/2026, non uno di riserva all'altro)
+- Canva (create-design Instagram Post Portrait 4:5): DEFAULT per recap (settimanale, mensile, annuale) e notizie ad alto impatto. Stile navy (11,21,48)→(19,41,107), verde #22C55E, rosso #F87171, grigio #94A3B8, pill "PILLOLE DI WALL STREET". Descrivi sempre lo stile da capo e controlla testo italiano e cifre slide per slide. Se Canva dà un errore reale (chiamata fallita, non "nessun credito"), rifai con PIL e segnalalo nel riepilogo.
+- PIL (Liberation Sans Bold/Regular) con gli stessi colori: DEFAULT per post con cifre/tabelle precise e per tutti gli altri post non assegnati a Canva.
 - Salva nel repo pubblico https://github.com/Zeuslar14/pillole-media in <anno-mese>/<cartella>/, push (author Claude noreply@anthropic.com), verifica gli URL raw.githubusercontent.com con HTTP 200.
 
 ## 3. Regola anti-doppione (5/12/2026: due post usciti insieme sabato 5/12 alle 10:00, errore da non ripetere)
