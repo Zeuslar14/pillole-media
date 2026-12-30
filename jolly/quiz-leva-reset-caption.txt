@@ -1,0 +1,13 @@
+L'indice fa +10%, poi -10%. Con un ETF a leva 2x, di 100 euro quanti te ne restano?
+
+96. L'indice si ferma a 99, quindi perde l'1%. La leva perde il 4%, non il 2.
+
+Il motivo è il reset giornaliero. Il primo giorno sali a 120, e il -20% del giorno dopo si calcola su 120, non su 100. Ripeti lo stesso su e giù dieci volte: indice circa 90, ETF a leva circa 66.
+
+Vale anche al contrario: con due +10% di fila la leva fa +44% contro +21%. Dopo il primo giorno il risultato dipende dalla strada che fa il prezzo, non solo da dove arriva.
+
+Esempio ipotetico, senza costi. Fonti: SEC/FINRA, Investor Alert su leveraged ETF (29/8/2023); justETF (9/3/2026).
+
+⚠️ Contenuto educativo, non è consulenza finanziaria.
+
+#pillolediwallstreet #quiz #etf #investimenti #educazionefinanziaria
