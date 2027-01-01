@@ -69,3 +69,10 @@ Vale per ogni contenuto: notizie, recap, jolly, quiz. Ogni strumento si usa dove
 - Crediti vidIQ: controlla vidiq_balance a ogni run in cui prepari qualcosa; spendili prima del rinnovo in ricerca hook, voce, musica, grafiche o video che servono a un contenuto, mai in generazioni doppie o senza uso. Metricool: prima i 20 del piano, poi vidIQ.
 - Nel messaggio a Luigi scrivi cosa hai usato, i crediti rimasti e cosa non ha funzionato.
 - Priorità (Luigi 1/01/2027, prevale sulla scelta di sez. 2): per grafiche e reel prima Canva e vidIQ, poi il resto (reel/reel.py, PIL). Crediti vidIQ, o altro a disposizione, anche per cercare le notizie virali e farsi aiutare su post e reel belli. Se Canva o vidIQ sbagliano testi o cifre, si correggono o si rifà con PIL: la precisione viene prima.
+
+## 7. Piano in prova (approvato da Luigi il 1/01/2027)
+- Notizie e quiz in reel: base reel/reel.py con voce gratis, copertina e grafiche con Canva. Caroselli per recap e temi pieni di numeri.
+- Crediti vidIQ (150 dal 12/01): circa 40 al mese per cercare contenuti virali (due ricerche a settimana da 5); il resto per musica, immagini o clip sui 2-3 reel più promettenti del mese. Voce a pagamento solo se quella gratis rende male.
+- Notizie: ricerca web ogni giorno; la ricerca virale di vidIQ serve a scegliere gancio e formato. I fatti si verificano sempre su 2 fonti.
+- Lunedì: risultati da Metricool e Instagram. Lunedì 25/01/2027 confronto reel contro caroselli (portata, salvataggi, nuovi follower) e proposta a Luigi di cosa tenere.
+- Ritmo invariato: 4-5 post a settimana.
