@@ -64,23 +64,23 @@ Twelve_Data (get_quote, get_time_series, get_market_movers); gli indici non sono
 ## 6. Usare tutto quello che abbiamo (Luigi 1/01/2027)
 Vale per ogni contenuto: notizie, recap, jolly, quiz. Ogni strumento si usa dove migliora il risultato, e i crediti che si rinnovano non si lasciano scadere.
 - Dati: Twelve_Data, Bigdata.com, WebSearch. Verifiche come in sez. 1 e 5.
-- Grafica e video: Canva (abbonamento) secondo sez. 2, reel/reel.py, PIL, generatori vidIQ.
+- Grafica: Canva (abbonamento) secondo sez. 2 e 8, PIL per tabelle e cifre. Reel: reel/reel.py, con musica, immagini o clip vidIQ solo sui 2-3 più promettenti del mese (sez. 7).
 - Hook e risultati: vidIQ (outlier, titoli, analytics dei post), analytics e orari migliori di Metricool, connettore Instagram.
-- Crediti vidIQ: controlla vidiq_balance a ogni run in cui prepari qualcosa; spendili prima del rinnovo in ricerca hook, voce, musica, grafiche o video che servono a un contenuto, mai in generazioni doppie o senza uso. Metricool: prima i 20 del piano, poi vidIQ.
+- Crediti vidIQ: controlla vidiq_balance a ogni run in cui prepari qualcosa; spendili prima del rinnovo in ricerca hook, musica, grafiche o clip che servono a un contenuto, mai in generazioni doppie o senza uso. Metricool: prima i 20 del piano, poi vidIQ.
 - Nel messaggio a Luigi scrivi cosa hai usato, i crediti rimasti e cosa non ha funzionato.
-- Priorità (Luigi 1/01/2027, prevale sulla scelta di sez. 2): per grafiche e reel prima Canva e vidIQ, poi il resto (reel/reel.py, PIL). Crediti vidIQ, o altro a disposizione, anche per cercare le notizie virali e farsi aiutare su post e reel belli. Se Canva o vidIQ sbagliano testi o cifre, si correggono o si rifà con PIL: la precisione viene prima.
+- Priorità (Luigi 1/01/2027, corretta lo stesso giorno). REEL: sempre reel/reel.py con la voce scelta da Luigi (jolly/STILE-REEL.md), perché i numeri escono giusti e costa zero. RECAP E CAROSELLI: prima Canva. Crediti vidIQ per cercare notizie virali e ganci. Se Canva o vidIQ sbagliano testi o cifre si correggono o si rifà con PIL: la precisione viene prima.
 
 ## 7. Piano in prova (approvato da Luigi il 1/01/2027)
-- Notizie e quiz in reel: base reel/reel.py con voce gratis, copertina e grafiche con Canva. Caroselli per recap e temi pieni di numeri.
-- Crediti vidIQ (150 dal 12/01): circa 40 al mese per cercare contenuti virali (due ricerche a settimana da 5); il resto per musica, immagini o clip sui 2-3 reel più promettenti del mese. Voce a pagamento solo se quella gratis rende male.
+- Notizie e quiz in reel: reel/reel.py con la voce scelta da Luigi. Niente copertina Canva sui reel: da vidIQ non si può caricare a parte, e la prima scena del programma mostra già il gancio. Caroselli per recap e temi pieni di numeri.
+- Crediti vidIQ (150 dal 12/01): circa 40 al mese per cercare contenuti virali (due ricerche a settimana da 5); il resto per musica, immagini o clip sui 2-3 reel più promettenti del mese. Niente voci a pagamento: la voce è quella scelta da Luigi.
 - Notizie: ricerca web ogni giorno; la ricerca virale di vidIQ serve a scegliere gancio e formato. I fatti si verificano sempre su 2 fonti.
-- Lunedì: risultati da Metricool e Instagram. Lunedì 25/01/2027 confronto reel contro caroselli (portata, salvataggi, nuovi follower) e proposta a Luigi di cosa tenere.
+- Lunedì: risultati da Metricool e Instagram. Lunedì 25/01/2027 confronto reel contro caroselli e proposta a Luigi di cosa tenere (sez. 8, Prova).
 - Ritmo invariato: 4-5 post a settimana.
 
 ## 8. Canva, vidIQ, Metricool: chi fa cosa (approvato da Luigi il 1/01/2027)
-- Canva = aspetto. Quattro modelli da preparare nella prima settimana di gennaio e poi riusare (si duplicano e si cambiano testi e cifre): recap; copertina notizia (base: design DAHfYrNRG14); copertina quiz; slide finale con lezione e disclaimer. Usi: recap del sabato, copertine di reel e caroselli, slide finale. Il lunedì si preparano le copertine dei post già in calendario. Animazioni e tabelle con calcoli: reel/reel.py e PIL. Controllare ogni slide prima di programmare.
+- Canva = aspetto. Tre modelli da preparare lunedì 4/01/2027 e poi riusare (si duplicano e si cambiano testi e cifre): recap; copertina dei caroselli (base: design DAHfYrNRG14); slide finale con lezione e disclaimer. Usi: recap del sabato, mensili, caroselli; mai per i reel. Il lunedì si preparano le grafiche dei recap e caroselli della settimana (passo scritto in regole/GIORNI.md). Animazioni: reel/reel.py; tabelle con calcoli: PIL. Controllare ogni slide prima di programmare. ID dei modelli pronti: (da scrivere qui quando esistono).
 - vidIQ = attenzione: cosa gira, ganci, pubblicazione dei reel.
 - Metricool = controllo: calendario dei caroselli, orari, risultati.
-- Orari: scegliere tra 10:00, 14:00 e 18:30 quello migliore secondo getBestTimeToPostByNetwork (restano anti-doppione, date fisse e recap del sabato 10:00).
-- Prova: per ogni post uscito annotare in jolly/RISULTATI.md data, formato, copertina (Canva o PIL), orario. Il 25/01/2027 leggere i dati come indizi (campione piccolo), contando prima salvataggi, condivisioni e nuovi follower.
+- Orari: durante la prova sempre 18:30, notizie comprese, e recap del sabato alle 10:00. Così tra reel e caroselli cambia solo il formato. 10:00 e 14:00 si usano solo se le 18:30 sono già occupate da un post che non si può spostare. Gli orari migliori di Metricool si riguardano dopo il 25/01/2027.
+- Prova: si confronta UNA cosa sola, reel contro caroselli e immagini. I numeri si scrivono ogni lunedì in jolly/RISULTATI.md. Il 25/01/2027 leggerli come indizi (campione piccolo): prima la portata (quante persone), poi i secondi guardati nei reel, poi salvataggi, condivisioni e nuovi follower, che oggi sono a zero o quasi.
 - Se un contenuto a costo zero va come uno costato crediti, i crediti vanno sulla ricerca dei temi.
