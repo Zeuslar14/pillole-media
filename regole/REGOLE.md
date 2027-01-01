@@ -76,3 +76,11 @@ Vale per ogni contenuto: notizie, recap, jolly, quiz. Ogni strumento si usa dove
 - Notizie: ricerca web ogni giorno; la ricerca virale di vidIQ serve a scegliere gancio e formato. I fatti si verificano sempre su 2 fonti.
 - Lunedì: risultati da Metricool e Instagram. Lunedì 25/01/2027 confronto reel contro caroselli (portata, salvataggi, nuovi follower) e proposta a Luigi di cosa tenere.
 - Ritmo invariato: 4-5 post a settimana.
+
+## 8. Canva, vidIQ, Metricool: chi fa cosa (approvato da Luigi il 1/01/2027)
+- Canva = aspetto. Quattro modelli da preparare nella prima settimana di gennaio e poi riusare (si duplicano e si cambiano testi e cifre): recap; copertina notizia (base: design DAHfYrNRG14); copertina quiz; slide finale con lezione e disclaimer. Usi: recap del sabato, copertine di reel e caroselli, slide finale. Il lunedì si preparano le copertine dei post già in calendario. Animazioni e tabelle con calcoli: reel/reel.py e PIL. Controllare ogni slide prima di programmare.
+- vidIQ = attenzione: cosa gira, ganci, pubblicazione dei reel.
+- Metricool = controllo: calendario dei caroselli, orari, risultati.
+- Orari: scegliere tra 10:00, 14:00 e 18:30 quello migliore secondo getBestTimeToPostByNetwork (restano anti-doppione, date fisse e recap del sabato 10:00).
+- Prova: per ogni post uscito annotare in jolly/RISULTATI.md data, formato, copertina (Canva o PIL), orario. Il 25/01/2027 leggere i dati come indizi (campione piccolo), contando prima salvataggi, condivisioni e nuovi follower.
+- Se un contenuto a costo zero va come uno costato crediti, i crediti vanno sulla ricerca dei temi.
