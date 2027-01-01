@@ -60,3 +60,11 @@ Qualità: prima di pubblicare rileggi slide e caption come un lettore esigente; 
 
 ## 5. Dati di mercato
 Twelve_Data (get_quote, get_time_series, get_market_movers); gli indici non sono disponibili, usa ETF proxy (SPY, QQQ, DIA, IWM, URTH, VGK, EEM, GLD, IEF) e dillo. Se Twelve_Data non risponde, WebSearch con 2 fonti.
+
+## 6. Usare tutto quello che abbiamo (Luigi 1/01/2027)
+Vale per ogni contenuto: notizie, recap, jolly, quiz. Ogni strumento si usa dove migliora il risultato, e i crediti che si rinnovano non si lasciano scadere.
+- Dati: Twelve_Data, Bigdata.com, WebSearch. Verifiche come in sez. 1 e 5.
+- Grafica e video: Canva (abbonamento) secondo sez. 2, reel/reel.py, PIL, generatori vidIQ.
+- Hook e risultati: vidIQ (outlier, titoli, analytics dei post), analytics e orari migliori di Metricool, connettore Instagram.
+- Crediti vidIQ: controlla vidiq_balance a ogni run in cui prepari qualcosa; spendili prima del rinnovo in ricerca hook, voce, musica, grafiche o video che servono a un contenuto, mai in generazioni doppie o senza uso. Metricool: prima i 20 del piano, poi vidIQ.
+- Nel messaggio a Luigi scrivi cosa hai usato, i crediti rimasti e cosa non ha funzionato.
