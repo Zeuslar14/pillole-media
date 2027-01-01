@@ -1,0 +1,111 @@
+{
+ "fonti": "Istat, spese delle famiglie 2025 (8/10/2026); Teleborsa (8/10/2026); Moneyfarm (12/10/2026)",
+ "scene": [
+  {
+   "tipo": "gancio",
+   "sopra": "La regola",
+   "grande": "50/30/20",
+   "sotto": "ha un problema: la casa",
+   "colore": "oro",
+   "parlato": "La regola cinquanta, trenta, venti ha un problema: la casa."
+  },
+  {
+   "tipo": "barre",
+   "titolo": "In teoria va così",
+   "voci": [
+    [
+     "Bisogni",
+     50,
+     "50%",
+     "rosso"
+    ],
+    [
+     "Desideri",
+     30,
+     "30%",
+     "oro"
+    ],
+    [
+     "Risparmio",
+     20,
+     "20%",
+     "verde"
+    ]
+   ],
+   "massimo": 100,
+   "parlato": "Metà ai bisogni, il trenta ai desideri, il venti al risparmio."
+  },
+  {
+   "tipo": "numero",
+   "sopra": "In Italia una famiglia spende",
+   "valore": 2782,
+   "unita": " EUR",
+   "sotto": "al mese, in media, nel 2025",
+   "colore": "oro",
+   "parlato": "Una famiglia italiana spende quasi duemilaottocento euro al mese."
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Di 100 EUR spesi",
+   "voci": [
+    [
+     "Casa ed energia",
+     36.0,
+     "36,0",
+     "rosso"
+    ],
+    [
+     "Cibo e bevande",
+     19.8,
+     "19,8",
+     "rosso"
+    ],
+    [
+     "Trasporti",
+     10.6,
+     "10,6",
+     "rosso"
+    ]
+   ],
+   "sotto": "Solo queste tre: 66,4",
+   "massimo": 100,
+   "nota": "Quote di spesa, non di stipendio. Casa: compresi gli affitti figurativi.",
+   "parlato": "Ma casa, cibo e trasporti, da soli, si prendono sessantasei euro ogni cento spesi."
+  },
+  {
+   "tipo": "barre",
+   "titolo": "Esempio: 1.600 EUR al mese",
+   "voci": [
+    [
+     "Bisogni",
+     1040,
+     "1.040 EUR",
+     "rosso"
+    ],
+    [
+     "Desideri",
+     240,
+     "240 EUR",
+     "oro"
+    ],
+    [
+     "Risparmio",
+     320,
+     "320 EUR",
+     "verde"
+    ]
+   ],
+   "sotto": "65/15/20 invece di 50/30/20",
+   "massimo": 1600,
+   "nota": "Esempio di fantasia, stipendio netto",
+   "parlato": "Con milleseicento euro puoi stringere sui desideri e tenere il venti per cento."
+  },
+  {
+   "tipo": "finale",
+   "grande": "Il 20% è un obiettivo, non una soglia.",
+   "domanda": "I tuoi bisogni quanto pesano?",
+   "parlato": "Non è una soglia, è un obiettivo. I tuoi bisogni quanto pesano?"
+  }
+ ],
+ "voce": "donna"
+}

@@ -1,3 +1,26 @@
+# Come si fa un reel (1/01/2027, approvato da Luigi: "sì per tutto", a 0 crediti)
+Dal 1/01/2027 notizie e jolly escono come reel (prova fino al 31/01/2027: da metà ottobre i reel hanno raggiunto in media 30 persone, caroselli e immagini 4). I reel si fanno con i programmi della cartella `reel/` di questo repo: niente crediti vidIQ.
+
+VOCE SCELTA: donna (provvisoria: Luigi sta scegliendo tra donna e uomo; quando decide si cambia solo questa riga)
+
+## Passi
+1. COPIONE. Copia `reel/esempio.json` e cambia i testi (istruzioni complete in cima a `reel/reel.py`). 5-7 scene, 15-30 secondi: gancio, 3-5 scene con UN numero o UN concetto ciascuna, finale con domanda. Tipi: gancio, testo, numero, barre, colonne, linea, elenco, quiz, finale. Usa scene diverse tra loro, mai tre scene di solo testo di fila.
+2. GANCIO. È anche la copertina: deve capirsi da solo, al massimo 10 parole, con un numero, una contraddizione o una domanda.
+3. PARLATO. Una frase breve per scena (meno di 15 parole), da persona che parla, non da annuncio. Racconta la scena, non legge ad alta voce le scritte. Numeri, percentuali e simboli in lettere ("trentasei per cento", "milleseicento euro"); nomi stranieri difficili: meglio evitarli o lasciarli solo scritti. Regole anti-AI e niente consigli come in REGOLE.md sez. 1.
+4. NUMERI. Ogni cifra ricalcolata in python e con 2 fonti datate; gli esempi inventati hanno "nota": "Esempio di fantasia". Una quota di spesa non è una quota di stipendio: se il confronto è impreciso, scrivilo nella nota.
+5. VIDEO. `python3 reel/reel.py <copione.json> <uscita.mp4>`. Il programma controlla testi, durata, audio, silenzi, schermo fermo e riascolta la voce. Deve rispondere REEL OK. Se dice STOP, correggi il copione come indicato; mai modificare il programma. Se dice STOP: VOCE e non basta riscrivere la frase, rifai con `--senza-voce` (musica ed effetti restano).
+6. ANTEPRIMA. Apri `<uscita>_anteprima.png` con Read e guarda ogni scena: testo tagliato o sovrapposto, numeri uguali al copione e alla caption. L'anteprima non va nel repo.
+
+## PUBBLICAZIONE
+- Commit e push di copione e video (author Claude noreply@anthropic.com), URL raw con HTTP 200.
+- vidIQ, 0 crediti: vidiq_video_upload (url = URL raw), poi vidiq_social_post_draft_create (INSTAGRAM, platformAccountId 30100324122892588, publishAt futuro con fuso, text = caption, media = video), poi vidiq_social_post_publish con postId e ultima revision; verifica con vidiq_social_post_list. Mai vidiq_instagram_publish_reel: pubblica subito.
+- Se vidIQ non risponde: Metricool createScheduledPost, Instagram tipo REEL (conta nei 20 al mese).
+- ETICHETTA AI: se il reel ha la voce generata metti isAiGenerated true (vale su vidIQ e su Metricool). Instagram la richiede per "un reel narrato con una voce fuori campo realistica generata dall'AI"; senza etichetta il contenuto può non essere più consigliato a chi non ci segue, con l'etichetta la distribuzione non cambia (TechCrunch, 2/12/2026). Reel senza voce: nessuna etichetta. Nella caption aggiungi la riga "Voce generata con AI."
+- Il reel va a Luigi nel messaggio con il parlato scritto.
+
+## CREDITI vidIQ (150 al mese, si rinnovano il 12)
+Non servono per i reel. Usali per cercare idee e ganci (vidiq_instagram_tiktok_outlier_search, 5 crediti). Per alternare, al massimo un reel al mese si può fare con video o voce di vidIQ e confrontarlo con i nostri: prima il prezzo (quoteOnly), solo se basta il saldo.
+
 # Stile dei reel di @pillolediwallstreet (deciso da Luigi il 5/12/2026)
 Luigi: il reel "La leva" è statico, non gli piace; gli piace il reel quiz Salesforce. I prossimi reel vanno fatti in modo dinamico. Riferimento da cui prendere l'impostazione (non da copiare): reel di @cronache_di_borsa sul lucchetto di Cloudflare.
 
@@ -13,7 +36,7 @@ Regole per i nostri reel:
 - Mai più di 2 secondi senza che cambi qualcosa a schermo.
 - Un'immagine o un elemento nuovo per ogni frase; i numeri compaiono animati (contatore, barra, grafico che si disegna).
 - Sottotitoli parola per parola con parola evidenziata (colore oro (250,204,21)).
-- Voce narrante o effetti sonori sincronizzati con i cambi (come nel quiz Salesforce).
+- Voce narrante, musica ed effetti sincronizzati con i cambi: li fa reel/reel.py.
 - Identità nostra: sfondo navy (11,21,48)→(19,41,107), verde #22C55E, rosso #F87171, oro, pill 'PILLOLE DI WALL STREET'. Non copiare grafica, font o illustrazioni del riferimento.
-- Costruzione locale con PIL + ffmpeg (controllo totale dei tempi) oppure vidIQ compose; immagini originali (disegni vettoriali o generati), mai foto o illustrazioni di altri.
-- Prima di costruire: script a Luigi (lui vuole vedere gli script dei reel).
+- Costruzione con reel/reel.py (vedi sopra); immagini originali (disegni vettoriali o generati), mai foto o illustrazioni di altri.
+- Jolly e quiz: lo script arriva a Luigi almeno 24 ore prima dell'uscita. Notizie: lo script è nel messaggio con cui lo avvisi.

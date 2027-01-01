@@ -1,2 +1,4 @@
 2026-12/reels/*/fr/
 2026-12/reels/*/audio.wav
+__pycache__/
+*_anteprima.png

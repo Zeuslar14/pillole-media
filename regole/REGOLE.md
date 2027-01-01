@@ -38,6 +38,7 @@ Qualità: prima di pubblicare rileggi slide e caption come un lettore esigente; 
 ## 2. Grafica (corretto il 30/12/2026: Canva NON va a crediti, è ad abbonamento — non esiste un controllo "se ha crediti" da fare, ed era la causa per cui Canva è rimasto fermo da inizio dicembre. Usare SEMPRE entrambi, secondo lo split del 30/11/2026, non uno di riserva all'altro)
 - Canva (create-design Instagram Post Portrait 4:5): DEFAULT per recap (settimanale, mensile, annuale) e notizie ad alto impatto. Stile navy (11,21,48)→(19,41,107), verde #22C55E, rosso #F87171, grigio #94A3B8, pill "PILLOLE DI WALL STREET". Descrivi sempre lo stile da capo e controlla testo italiano e cifre slide per slide. Se Canva dà un errore reale (chiamata fallita, non "nessun credito"), rifai con PIL e segnalalo nel riepilogo.
 - PIL (Liberation Sans Bold/Regular) con gli stessi colori: DEFAULT per post con cifre/tabelle precise e per tutti gli altri post non assegnati a Canva.
+- Dal 1/01/2027 notizie e jolly escono come reel (jolly/STILE-REEL.md): questa sezione vale per recap, mensili e per i caroselli di riserva.
 - Salva nel repo pubblico https://github.com/Zeuslar14/pillole-media in <anno-mese>/<cartella>/, push (author Claude noreply@anthropic.com), verifica gli URL raw.githubusercontent.com con HTTP 200.
 
 ## 3. Regola anti-doppione (5/12/2026: due post usciti insieme sabato 5/12 alle 10:00, errore da non ripetere)
@@ -52,7 +53,7 @@ Qualità: prima di pubblicare rileggi slide e caption come un lettore esigente; 
 - Mai pubblicazione immediata: sempre una data futura.
 - Metricool (piano free): massimo 20 pubblicazioni dal planner al mese, reset il 1°; conta con getScheduledPosts e scrivi "n su 20" nel messaggio; avvisa a 17. createScheduledPost, rete Instagram, carosello o immagine.
 - Oltre 20, o se Metricool rifiuta: vidIQ. Instagram accetta SOLO JPEG (qualità 92): slide nel repo pubblico, vidiq_upload_image con l'URL raw, vidiq_social_post_draft_create con INSTAGRAM platformAccountId 30100324122892588 e publishAt, ready true, poi vidiq_social_post_publish con postId e revision (0 crediti). Se la bozza torna "refused", riaggiungi la destinazione dopo il draft_update.
-- Reel sempre via vidIQ, senza etichetta AI.
+- Reel: programma reel/reel.py e pubblicazione via vidIQ come in jolly/STILE-REEL.md. Etichetta AI (isAiGenerated true) sempre se c'è una voce generata, perché Instagram la richiede; senza voce niente etichetta (corretto il 1/01/2027: prima qui c'era "senza etichetta AI" per tutti).
 - Mai lo stesso post su due canali. Mai cancellare post; mai toccare quelli già pubblicati.
 - Spostare: Metricool updateScheduledPost (serve id e uuid; reinvia il post com'è cambiando solo publicationDate, o draft true); vidIQ vidiq_social_post_draft_update con replaceScheduled true e la nuova publishAt, poi vidiq_social_post_publish con l'ultima revision.
 - Se qualcosa fallisce non ritentare alla cieca: spiega a Luigi.
