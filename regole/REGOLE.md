@@ -68,3 +68,4 @@ Vale per ogni contenuto: notizie, recap, jolly, quiz. Ogni strumento si usa dove
 - Hook e risultati: vidIQ (outlier, titoli, analytics dei post), analytics e orari migliori di Metricool, connettore Instagram.
 - Crediti vidIQ: controlla vidiq_balance a ogni run in cui prepari qualcosa; spendili prima del rinnovo in ricerca hook, voce, musica, grafiche o video che servono a un contenuto, mai in generazioni doppie o senza uso. Metricool: prima i 20 del piano, poi vidIQ.
 - Nel messaggio a Luigi scrivi cosa hai usato, i crediti rimasti e cosa non ha funzionato.
+- Priorità (Luigi 1/01/2027, prevale sulla scelta di sez. 2): per grafiche e reel prima Canva e vidIQ, poi il resto (reel/reel.py, PIL). Crediti vidIQ, o altro a disposizione, anche per cercare le notizie virali e farsi aiutare su post e reel belli. Se Canva o vidIQ sbagliano testi o cifre, si correggono o si rifà con PIL: la precisione viene prima.
