@@ -50,6 +50,7 @@ COL = {"bianco": (255, 255, 255), "oro": (250, 204, 21), "verde": (34, 197, 94),
 NAVY = (11, 21, 48)
 DISCLAIMER = "Contenuto educativo, non è consulenza finanziaria."
 MIN_PX = 44
+DURATA = (12, 20)                # secondi; obiettivo 15-18 (Luigi, 1/01/2027: chi guarda si ferma in media 6-7 secondi)
 
 
 class Stop(Exception):
@@ -102,10 +103,10 @@ def misura(t, s, bold=True):
 
 def adatta(t, s, largo=LARGO, righe=2, minimo=MIN_PX, bold=True):
     """a capo e, se serve, carattere piu' piccolo; mai sotto il minimo"""
-    t = euro(t).strip()
+    t = re.sub(r"(\d) ([€$%])", "\\1\u00a0\\2", euro(t).strip())        # cifra e simbolo restano sulla stessa riga
     while True:
         out, cur = [], ""
-        for p in t.split():
+        for p in t.split(" "):
             n = (cur + " " + p).strip()
             if cur and misura(n, s, bold) > largo:
                 out.append(cur); cur = p
@@ -113,8 +114,8 @@ def adatta(t, s, largo=LARGO, righe=2, minimo=MIN_PX, bold=True):
                 cur = n
         out.append(cur)
         if len(out) <= righe and all(misura(r, s, bold) <= largo for r in out):
-            if len(out) == 2 and len(out[1].split()) == 1 and len(out[0].split()) > 2:   # niente parola sola
-                a = out[0].split()
+            if len(out) == 2 and len(out[1].split(" ")) == 1 and len(out[0].split(" ")) > 2:   # niente parola sola
+                a = out[0].split(" ")
                 n = a[-1] + " " + out[1]
                 if misura(n, s, bold) <= largo:
                     out = [" ".join(a[:-1]), n]
@@ -522,7 +523,7 @@ class Scena:
         for x in self.b:
             x[4] += dy
         self.fo = adatta("Fonti: " + q["_fonti"], 34, righe=3, minimo=28, bold=False)
-        self.dur = self.fine + 1.6
+        self.dur = max(3.2, self.fine + 0.9)
 
     def dis_finale(self, T, t):
         self._disegna(T, t)
@@ -643,8 +644,8 @@ def controlla_copione(q):
     if not str(q.get("fonti", "")).strip():
         raise Stop("manca «fonti»: servono almeno 2 fonti con data")
     sc = q.get("scene") or []
-    if not 4 <= len(sc) <= 10:
-        raise Stop("servono da 4 a 10 scene")
+    if not 3 <= len(sc) <= 6:
+        raise Stop("servono da 3 a 6 scene, meglio 4")
     if sc[0].get("tipo") != "gancio" or sc[-1].get("tipo") != "finale":
         raise Stop("la prima scena deve essere «gancio» e l'ultima «finale»")
     for i, s in enumerate(sc):
@@ -675,8 +676,8 @@ def controlla(f):
         err.append("formato video diverso da 1080x1920 h264")
     if not a or a["codec_name"] != "aac":
         err.append("manca l'audio")
-    if not 12 <= dur <= 35:
-        err.append(f"durata {dur:.1f} s: deve stare tra 12 e 35")
+    if not DURATA[0] <= dur <= DURATA[1] + 0.2:
+        err.append(f"durata {dur:.1f} s: deve stare tra {DURATA[0]} e {DURATA[1]}")
     if mb > 90:
         err.append(f"file di {mb:.0f} MB, troppo grande")
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-vn", "-af", "loudnorm=print_format=json,silencedetect=n=-45dB:d=0.8", "-f", "null", "-"],
@@ -716,8 +717,9 @@ def crea(cop, out, senza_voce=False):
         q["scene"][-1]["_ai"] = True
     scene = [Scena(s, i) for i, s in enumerate(q["scene"])]
     dur = sum(s.dur for s in scene)
-    if not 12 <= dur <= 35:
-        raise Stop(f"durata {dur:.1f} s: deve stare tra 12 e 35. " + ("Togli una scena o accorcia." if dur > 35 else "Aggiungi una scena."))
+    if not DURATA[0] <= dur <= DURATA[1]:
+        raise Stop(f"durata {dur:.1f} s: deve stare tra {DURATA[0]} e {DURATA[1]}, meglio 15-18 (" + ", ".join(f"scena {i + 1}: {s.dur:.1f}" for i, s in enumerate(scene)) + "). "
+                   + ("Togli una scena o accorcia il parlato." if dur > DURATA[1] else "Aggiungi una scena."))
     for i, s in enumerate(scene):
         c = sorted(s.cambi) + [s.dur]
         if max(b - a for a, b in zip(c, c[1:])) > (4.2 if s.voci else 3.2):

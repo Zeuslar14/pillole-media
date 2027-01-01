@@ -19,48 +19,22 @@
     "Sono uguali"
    ],
    "giusta": 2,
-   "parlato": "Quale vale di più, in media?",
-   "parlato_risposta": "La scommessa: tremiladuecento."
+   "parlato_risposta": "Vale di più la scommessa."
   },
   {
    "tipo": "numero",
    "sopra": "Eppure i soldi sicuri li sceglie",
    "valore": 80,
    "unita": "%",
-   "sotto": "delle persone, nello studio del 1979",
+   "sotto": "delle persone, studio del 1979",
    "colore": "verde",
-   "parlato": "Eppure l'ottanta per cento delle persone sceglie i soldi sicuri."
-  },
-  {
-   "tipo": "testo",
-   "righe": [
-    "Ora al contrario.",
-    [
-     "Perdi 3.000 EUR sicuri",
-     "rosso"
-    ],
-    "oppure",
-    [
-     "80% di perderne 4.000",
-     "rosso"
-    ]
-   ],
-   "parlato": "Ora al contrario. Perdi tremila euro sicuri, oppure rischi di perderne quattromila."
-  },
-  {
-   "tipo": "numero",
-   "sopra": "Qui rischia il",
-   "valore": 92,
-   "unita": "%",
-   "sotto": "anche se in media perde di più",
-   "colore": "rosso",
-   "parlato": "Qui rischia il novantadue per cento, anche se in media perde di più."
+   "parlato": "Eppure l'ottanta per cento sceglie i soldi sicuri."
   },
   {
    "tipo": "finale",
-   "grande": "Se vinciamo evitiamo il rischio. Se perdiamo lo cerchiamo.",
-   "domanda": "E tu, con un titolo in rosso?",
-   "parlato": "Quando vinciamo, evitiamo il rischio. Quando perdiamo, lo cerchiamo."
+   "grande": "E se invece c'è da perdere?",
+   "domanda": "Lì cambiamo idea: leggi nel testo",
+   "parlato": "E se invece c'è da perdere? Lì cambiamo idea."
   }
  ]
 }
