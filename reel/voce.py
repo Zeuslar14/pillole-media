@@ -27,6 +27,10 @@ FILE = {"duration_predictor.onnx": [("p1", 0)], "text_encoder.onnx": [("p1", k) 
 PIP = ["sherpa-onnx==2.0.4", "onnx-asr==0.14.0", "onnxruntime"]
 
 
+ACCENTI = {"desideri": "desidèri", "aliquota": "àliquota", "aliquote": "àliquote", "broker": "bròker",
+           "perdono": "pèrdono", "capita": "càpita"}      # parole che la voce accenta male (Luigi, 1/01/2027)
+
+
 class VoceKO(Exception):
     pass
 
@@ -130,6 +134,7 @@ def controlla_testo(t):
         raise VoceKO(f"nel parlato i numeri e i simboli vanno scritti in lettere: «{t}»")
     if len(t) < 3 or len(t) > 260:
         raise VoceKO(f"parlato troppo {'corto' if len(t) < 3 else 'lungo, accorcialo'}: «{t[:60]}»")
+    t = re.sub(r"[A-Za-zàèéìòù]+", lambda m: ACCENTI.get(m.group().lower(), m.group()) if m.group().islower() else m.group(), t)
     return t if t[-1] in ".!?" else t + "."
 
 

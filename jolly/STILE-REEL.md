@@ -1,12 +1,12 @@
 # Come si fa un reel (1/01/2027, approvato da Luigi: "sì per tutto", a 0 crediti)
 Dal 1/01/2027 notizie e jolly escono come reel (prova fino al 31/01/2027: da metà ottobre i reel hanno raggiunto in media 30 persone, caroselli e immagini 4). I reel si fanno con i programmi della cartella `reel/` di questo repo: niente crediti vidIQ.
 
-VOCE SCELTA: donna (provvisoria: Luigi sta scegliendo tra donna e uomo; quando decide si cambia solo questa riga)
+VOCE SCELTA: uomo (Luigi, 1/01/2027)
 
 ## Passi
 1. COPIONE. Copia `reel/esempio.json` e cambia i testi (istruzioni complete in cima a `reel/reel.py`). 5-7 scene, 15-30 secondi: gancio, 3-5 scene con UN numero o UN concetto ciascuna, finale con domanda. Tipi: gancio, testo, numero, barre, colonne, linea, elenco, quiz, finale. Usa scene diverse tra loro, mai tre scene di solo testo di fila.
 2. GANCIO. È anche la copertina: deve capirsi da solo, al massimo 10 parole, con un numero, una contraddizione o una domanda.
-3. PARLATO. Una frase breve per scena (meno di 15 parole), da persona che parla, non da annuncio. Racconta la scena, non legge ad alta voce le scritte. Numeri, percentuali e simboli in lettere ("trentasei per cento", "milleseicento euro"); nomi stranieri difficili: meglio evitarli o lasciarli solo scritti. Regole anti-AI e niente consigli come in REGOLE.md sez. 1.
+3. PARLATO. Una frase breve per scena (meno di 15 parole), da persona che parla, non da annuncio. Racconta la scena, non legge ad alta voce le scritte. Numeri, percentuali e simboli in lettere ("trentasei per cento", "milleseicento euro"); nomi stranieri difficili: meglio evitarli o lasciarli solo scritti. Se una parola si può accentare in due modi (es. desidèri / desìderi) scrivi l'accento giusto nel parlato; le più comuni le corregge già il programma. Regole anti-AI e niente consigli come in REGOLE.md sez. 1.
 4. NUMERI. Ogni cifra ricalcolata in python e con 2 fonti datate; gli esempi inventati hanno "nota": "Esempio di fantasia". Una quota di spesa non è una quota di stipendio: se il confronto è impreciso, scrivilo nella nota.
 5. VIDEO. `python3 reel/reel.py <copione.json> <uscita.mp4>`. Il programma controlla testi, durata, audio, silenzi, schermo fermo e riascolta la voce. Deve rispondere REEL OK. Se dice STOP, correggi il copione come indicato; mai modificare il programma. Se dice STOP: VOCE e non basta riscrivere la frase, rifai con `--senza-voce` (musica ed effetti restano).
 6. ANTEPRIMA. Apri `<uscita>_anteprima.png` con Read e guarda ogni scena: testo tagliato o sovrapposto, numeri uguali al copione e alla caption. L'anteprima non va nel repo.
