@@ -18,8 +18,8 @@ VOCE SCELTA: uomo ("voce": "uomo"; scelta definitiva di Luigi, 1/01/2027: non ca
 - ETICHETTA AI: se il reel ha la voce generata metti isAiGenerated true (vale su vidIQ e su Metricool). Instagram la richiede per "un reel narrato con una voce fuori campo realistica generata dall'AI"; senza etichetta il contenuto può non essere più consigliato a chi non ci segue, con l'etichetta la distribuzione non cambia (TechCrunch, 2/12/2026). Reel senza voce: nessuna etichetta. Nella caption aggiungi la riga "Voce generata con AI."
 - Il reel va a Luigi nel messaggio con il parlato scritto.
 
-## CREDITI vidIQ (150 al mese, si rinnovano il 12)
-Non servono per i reel. Usali per cercare idee e ganci (vidiq_instagram_tiktok_outlier_search, 5 crediti). Per alternare, al massimo un reel al mese si può fare con video o voce di vidIQ e confrontarlo con i nostri: prima il prezzo (quoteOnly), solo se basta il saldo.
+## CREDITI vidIQ
+Il reel di base non ne usa. Come spenderli (ricerca dei ganci, musica, immagini o clip sui reel più promettenti) è scritto in regole/REGOLE.md sez. 6-7, il piano approvato da Luigi il 1/01/2027, che vale più di questo file se dicono cose diverse. La voce resta sempre quella scelta da Luigi.
 
 # Stile dei reel di @pillolediwallstreet (deciso da Luigi il 5/12/2026)
 Luigi: il reel "La leva" è statico, non gli piace; gli piace il reel quiz Salesforce. I prossimi reel vanno fatti in modo dinamico. Riferimento da cui prendere l'impostazione (non da copiare): reel di @cronache_di_borsa sul lucchetto di Cloudflare.
