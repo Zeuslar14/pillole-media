@@ -23,36 +23,31 @@ def save(im, n):
 
 # 1 gancio
 im, d = base(1)
-T(d, 300, '1° gennaio 2027:', 80); T(d, 395, 'tre novità,', 80); T(d, 490, 'tre asterischi.', 80, GO)
-for i, (v, c, s) in enumerate([('80 kW', G, 'bollo auto'), ('-7,6%', G, 'bolletta della luce'), ('+2,1%', R, 'pedaggi')]):
-    y = 590 + i * 200; card(d, y, 170)
-    d.text((120, y + 85), v, font=F(100), fill=c, anchor='lm'); d.text((960, y + 85), s, font=F(38, False), fill=WH, anchor='rm')
-T(d, 1240, 'Cosa c’è scritto in piccolo', 34, Y, False); save(im, 1)
+T(d, 300, '1° gennaio 2027:', 80); T(d, 395, 'luce giù,', 80, G); T(d, 490, 'pedaggi su.', 80, R)
+for i, (v, c, s) in enumerate([('-7,6%', G, 'bolletta della luce *'), ('+2,1%', R, 'pedaggi *')]):
+    y = 630 + i * 220; card(d, y, 180)
+    d.text((120, y + 90), v, font=F(110), fill=c, anchor='lm'); d.text((960, y + 90), s, font=F(38, False), fill=WH, anchor='rm')
+T(d, 1240, '* Con due cose scritte in piccolo', 34, Y, False); save(im, 1)
 
-# 2 bollo
+# 2 luce: chi
 im, d = base(2)
-T(d, 290, 'Bollo auto: niente', 72); T(d, 375, 'fino a 80 kW.', 72, G)
-T(d, 480, 'Vale per un solo veicolo a testa,', 44, WH, False)
-T(d, 540, 'assicurato. Auto a benzina,', 44, WH, False)
-T(d, 600, 'diesel o ibride: elettriche escluse.', 44, WH, False)
-card(d, 670, 470); T(d, 745, '* L’asterisco', 52, GO, True, 120)
-T(d, 820, 'In Sicilia, Trento e Bolzano serve', 42, WH, False, 120)
-T(d, 875, 'prima un accordo con lo Stato.', 42, WH, False, 120)
-T(d, 955, 'Altrove le Regioni si muovono in', 42, WH, False, 120)
-T(d, 1010, 'ordine sparso: se paghi con addebito', 42, WH, False, 120)
-T(d, 1065, 'in banca, controlla il conto.', 42, WH, False, 120)
-T(d, 1215, 'I kW sono sul libretto, alla voce P.2.', 38, Y, False); save(im, 2)
-
-# 3 luce
-im, d = base(3)
 T(d, 290, 'Luce: il calo è', 72); T(d, 375, 'per pochi.', 72, GO)
-T(d, 590, '-7,6%', 190, G)
-T(d, 670, 'primo trimestre 2027, solo clienti', 42, WH, False)
-T(d, 728, 'vulnerabili in Maggior Tutela', 42, WH, False)
-T(d, 786, '(circa 3 milioni).', 42, WH, False)
-card(d, 850, 340); T(d, 930, '* E guardando un anno intero?', 46, GO, True, 120)
-T(d, 1015, '731,42 €', 72, R, True, 120); T(d, 1070, 'aprile 2026 - marzo 2027', 36, WH, False, 120)
-T(d, 1135, '590,73 € l’anno prima: +23,8%.', 44, WH, True, 120)
+T(d, 620, '-7,6%', 220, G)
+T(d, 720, 'primo trimestre 2027,', 48, WH, False)
+T(d, 785, 'rispetto al trimestre prima.', 48, WH, False)
+card(d, 870, 300); T(d, 955, '* Per chi vale', 52, GO, True, 120)
+T(d, 1030, 'Solo i clienti vulnerabili ancora', 44, WH, False, 120)
+T(d, 1090, 'in Maggior Tutela: circa 3 milioni.', 44, WH, False, 120)
+save(im, 2)
+
+# 3 luce: anno intero
+im, d = base(3)
+T(d, 290, 'E su un anno', 72); T(d, 375, 'intero?', 72, R)
+T(d, 600, '+23,8%', 190, R)
+card(d, 690, 330); T(d, 775, '731,42 €', 80, WH, True, 120); T(d, 830, 'aprile 2026 - marzo 2027', 38, Y, False, 120)
+T(d, 925, '590,73 €', 60, WH, True, 120); T(d, 975, 'i dodici mesi prima', 38, Y, False, 120)
+T(d, 1105, 'Un trimestre in calo non cancella', 44, WH, False)
+T(d, 1165, 'un anno più caro.', 44, WH, False)
 T(d, 1245, 'Spesa del cliente tipo vulnerabile (ARERA).', 30, Y, False); save(im, 3)
 
 # 4 pedaggi
@@ -71,9 +66,9 @@ T(d, 1240, 'Esempio prima degli arrotondamenti.', 30, Y, False); save(im, 4)
 # 5 sintesi
 im, d = base(5)
 T(d, 290, 'In pratica.', 72, G)
-for i, (a, b) in enumerate([('Controlla i kW sul libretto', 'e se hai l’addebito del bollo.'), ('Guarda che contratto luce hai', 'prima di aspettarti il -7,6%.'), ('Il numero del titolo vale', 'per qualcuno: sei tra quelli?')]):
+for i, (a, b) in enumerate([('Guarda che contratto luce hai', 'prima di aspettarti il -7,6%.'), ('Confronta un anno di bollette,', 'non solo un trimestre.'), ('Il numero del titolo vale', 'per qualcuno: sei tra quelli?')]):
     y = 380 + i * 200; card(d, y, 170)
     d.text((120, y + 58), a, font=F(42), fill=WH, anchor='lm'); d.text((120, y + 115), b, font=F(42, False), fill=WH, anchor='lm')
 d.polygon([(105, 1030), (80, 1074), (130, 1074)], fill=GO); d.text((105, 1060), '!', font=F(28), fill=NV, anchor='mm'); T(d, 1070, 'Contenuto educativo,', 44, GO, True, 148); T(d, 1130, 'non è consulenza finanziaria.', 44, GO)
-T(d, 1210, 'Fonti: Altroconsumo, RDS, Sky TG24, ARERA via Teleborsa,', 28, Y, False)
-T(d, 1245, 'Diario del Web, MIT, Dire.', 28, Y, False); save(im, 5)
+T(d, 1210, 'Fonti: ARERA via Teleborsa, Diario del Web,', 28, Y, False)
+T(d, 1245, 'MIT, Dire.', 28, Y, False); save(im, 5)
