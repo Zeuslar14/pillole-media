@@ -46,6 +46,7 @@ Qualità: prima di pubblicare rileggi slide e caption come un lettore esigente; 
 - Sabato 10:00 riservato al recap settimanale; 31/12 18:30 al carosello annuale.
 - Slot: 10:00, 14:00 o 18:30 Europe/Rome; se occupato, il primo slot libero dopo rispettando le 6 ore.
 - Dopo aver programmato, rileggi gli elenchi e controlla che non ci siano due uscite alla stessa ora; se ci sono, sposta il tuo.
+- Tema già trattato (Luigi 1/01/2027): si può rimettere se il nuovo post lo approfondisce (condizioni, cosa fare, numeri non ancora detti) e tratta anche altri temi. Ripetere le stesse informazioni e basta resta un doppione.
 
 ## 4. Pubblicazione
 - Mai pubblicazione immediata: sempre una data futura.
