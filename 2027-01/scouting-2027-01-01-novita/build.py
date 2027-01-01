@@ -41,7 +41,7 @@ T(d, 875, 'prima un accordo con lo Stato.', 42, WH, False, 120)
 T(d, 955, 'Altrove le Regioni si muovono in', 42, WH, False, 120)
 T(d, 1010, 'ordine sparso: se paghi con addebito', 42, WH, False, 120)
 T(d, 1065, 'in banca, controlla il conto.', 42, WH, False, 120)
-T(d, 1180, 'I kW sono sul libretto, alla voce P.2.', 38, Y, False); save(im, 2)
+T(d, 1215, 'I kW sono sul libretto, alla voce P.2.', 38, Y, False); save(im, 2)
 
 # 3 luce
 im, d = base(3)
