@@ -1,7 +1,7 @@
 # Come si fa un reel (1/01/2027, approvato da Luigi: "sì per tutto", a 0 crediti)
 Dal 1/01/2027 notizie e jolly escono come reel (prova fino al 31/01/2027: da metà ottobre i reel hanno raggiunto in media 30 persone, caroselli e immagini 4). I reel si fanno con i programmi della cartella `reel/` di questo repo: niente crediti vidIQ.
 
-VOCE SCELTA: uomo (Luigi, 1/01/2027)
+VOCE SCELTA: uomo ("voce": "uomo"; scelta definitiva di Luigi, 1/01/2027: non cambiarla). Se Luigi segnala una parola letta male, aggiungila con l'accento giusto in ACCENTI dentro reel/voce.py e rifai il reel.
 
 ## Passi
 1. COPIONE. Copia `reel/esempio.json` e cambia i testi (istruzioni complete in cima a `reel/reel.py`). 5-7 scene, 15-30 secondi: gancio, 3-5 scene con UN numero o UN concetto ciascuna, finale con domanda. Tipi: gancio, testo, numero, barre, colonne, linea, elenco, quiz, finale. Usa scene diverse tra loro, mai tre scene di solo testo di fila.

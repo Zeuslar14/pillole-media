@@ -1,0 +1,78 @@
+{
+ "fonti": "calcolo nostro, 200 EUR al mese con interessi mensili. Rendimenti ipotetici, tasse e costi esclusi.",
+ "voce": "uomo",
+ "nota": "Esempio ipotetico, tasse e costi esclusi",
+ "scene": [
+  {
+   "tipo": "gancio",
+   "sopra": "200 EUR al mese",
+   "grande": "20 anni",
+   "sotto": "Quanti ne hai alla fine?",
+   "parlato": "Duecento euro al mese, per vent'anni. Quanti ne hai alla fine?"
+  },
+  {
+   "tipo": "quiz",
+   "domanda": "Ne versi 48.000. Al 5% l'anno diventano…",
+   "opzioni": [
+    "48.000 EUR",
+    "82.200 EUR",
+    "120.000 EUR"
+   ],
+   "giusta": 2,
+   "parlato": "Ne versi quarantottomila, al cinque per cento ipotetico.",
+   "parlato_risposta": "Ottantaduemila."
+  },
+  {
+   "tipo": "barre",
+   "titolo": "82.200 EUR, divisi così",
+   "massimo": 82207,
+   "voci": [
+    [
+     "Versati da te",
+     48000,
+     "48.000 EUR",
+     "oro"
+    ],
+    [
+     "Interessi",
+     34207,
+     "34.200 EUR",
+     "verde"
+    ]
+   ],
+   "sotto": "Gli interessi fanno altri interessi",
+   "parlato": "Trentaquattromila non li hai messi tu: li hanno fatti gli interessi."
+  },
+  {
+   "tipo": "colonne",
+   "titolo": "Se ogni anno rende…",
+   "voci": [
+    [
+     "3%",
+     65660,
+     "65.700 EUR",
+     "grigio"
+    ],
+    [
+     "5%",
+     82207,
+     "82.200 EUR",
+     "oro"
+    ],
+    [
+     "7%",
+     104185,
+     "104.200 EUR",
+     "verde"
+    ]
+   ],
+   "parlato": "Al tre per cento ti fermi a sessantacinquemila. Al sette superi i centomila."
+  },
+  {
+   "tipo": "finale",
+   "grande": "Il tempo lavora insieme ai soldi.",
+   "domanda": "Tu quale numero avevi scelto?",
+   "parlato": "Il tempo lavora insieme ai soldi. Tu quale numero avevi scelto?"
+  }
+ ]
+}

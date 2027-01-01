@@ -8,13 +8,13 @@
 Scrive anche uscita_anteprima.png (un fotogramma per cambio): va guardata sempre.
 Video 1080x1920 a 30 fps, grafica della pagina, musica ed effetti generati qui
 (originali, nessun diritto d'autore). Serve: Pillow, numpy, ffmpeg. Voce narrante italiana
-gratis con voce.py (stessa cartella): "voce":"donna" o "uomo" e un "parlato" nelle scene.
+gratis con voce.py (stessa cartella): "voce":"uomo" e un "parlato" nelle scene.
 Se c'e' la voce, su Instagram va messa l'etichetta AI (isAiGenerated true).
 
 COPIONE
 {
  "fonti": "Istat (8/10/2026), Moneyfarm (12/10/2026)",      obbligatorio
- "voce":  "donna",                                          facoltativo: donna, uomo
+ "voce":  "uomo",                                           facoltativo: uomo (voce della pagina), donna
  "nota":  "Esempio di fantasia",                            facoltativo, in piccolo su ogni scena (o dentro una scena sola)
  "scene": [
   {"tipo":"gancio","sopra":"La regola","grande":"50/30/20","sotto":"non torna quasi mai","colore":"oro",
@@ -366,27 +366,31 @@ class Scena:
         if not 2 <= len(v) <= 3:
             raise Stop(f"scena {self.i + 1}: 2 o 3 colonne")
         self.y0 = self._titolo() + 110
-        self.yb = BASSO - 110 - self._sotto(1.7)
-        self.quando(0.4, "sale")
-        self.quando(1.25, "ding" if not self.so else None)
+        fine = 0.4 + 0.65 * len(v) + 0.3                  # le colonne salgono una alla volta
+        self.yb = BASSO - 110 - self._sotto(fine)
+        for k in range(len(v)):
+            self.quando(0.4 + 0.65 * k, "sale" if k == 0 else "pop")
+        self.fv = 72
+        while max(misura(euro(x[2]), self.fv) for x in v) > LARGO / len(v) - 16:
+            self.fv -= 2
         for x in v:
-            if misura(euro(x[2]), 72) > LARGO / len(v) - 10 or misura(euro(x[0]), 46) > LARGO / len(v) - 10:
+            if self.fv < 46 or misura(euro(x[0]), 46) > LARGO / len(v) - 10:
                 raise Stop(f"scena {self.i + 1}: scritta troppo lunga in «{x[0]}»")
-        self.dur = 3.6 if self.so else 2.8
+        self.dur = fine + (1.9 if self.so else 1.3)
 
     def dis_colonne(self, T, t):
         self._dis_titolo(T, t)
         v = self.q["voci"]
-        p = ease((t - 0.4) / 0.85)
-        if p > 0:
-            mx = max(float(x[1]) for x in v)
-            lar = min(290, LARGO / len(v) - 50)
-            for k, x in enumerate(v):
+        mx = max(float(x[1]) for x in v)
+        lar = min(290, LARGO / len(v) - 50)
+        for k, x in enumerate(v):
+            p = ease((t - 0.4 - 0.65 * k) / 0.7)
+            if p > 0:
                 cx = W / 2 + (k - (len(v) - 1) / 2) * (LARGO / len(v))
                 h = (self.yb - self.y0) * float(x[1]) / mx * p
                 co = COL[x[3] if len(x) > 3 else "oro"]
                 T.box([cx - lar / 2, self.yb - max(h, 40), cx + lar / 2, self.yb], co, 28)
-                T.testo(cx, self.yb - max(h, 40) - 52, euro(x[2]), 72, "bianco", a=min(1, p * 1.3))
+                T.testo(cx, self.yb - max(h, 40) - 52, euro(x[2]), self.fv, "bianco", a=min(1, p * 1.3))
                 T.testo(cx, self.yb + 48, euro(x[0]), 46, co, a=p)
         self._dis_sotto(T, t)
 

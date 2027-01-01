@@ -1,0 +1,66 @@
+{
+ "fonti": "Kahneman e Tversky, Econometrica 47(2), 1979; Econlib, biografia di D. Kahneman",
+ "voce": "uomo",
+ "nota": "Scelte ipotetiche; nello studio le cifre erano in lire israeliane",
+ "scene": [
+  {
+   "tipo": "gancio",
+   "sopra": "3.000 EUR sicuri, o",
+   "grande": "l'80%",
+   "sotto": "di vincerne 4.000?",
+   "parlato": "Tremila euro sicuri, o l'ottanta per cento di vincerne quattromila?"
+  },
+  {
+   "tipo": "quiz",
+   "domanda": "Quale vale di più, in media?",
+   "opzioni": [
+    "3.000 sicuri",
+    "80% di 4.000",
+    "Sono uguali"
+   ],
+   "giusta": 2,
+   "parlato": "Quale vale di più, in media?",
+   "parlato_risposta": "La scommessa: tremiladuecento."
+  },
+  {
+   "tipo": "numero",
+   "sopra": "Eppure i soldi sicuri li sceglie",
+   "valore": 80,
+   "unita": "%",
+   "sotto": "delle persone, nello studio del 1979",
+   "colore": "verde",
+   "parlato": "Eppure l'ottanta per cento delle persone sceglie i soldi sicuri."
+  },
+  {
+   "tipo": "testo",
+   "righe": [
+    "Ora al contrario.",
+    [
+     "Perdi 3.000 EUR sicuri",
+     "rosso"
+    ],
+    "oppure",
+    [
+     "80% di perderne 4.000",
+     "rosso"
+    ]
+   ],
+   "parlato": "Ora al contrario. Perdi tremila euro sicuri, oppure rischi di perderne quattromila."
+  },
+  {
+   "tipo": "numero",
+   "sopra": "Qui rischia il",
+   "valore": 92,
+   "unita": "%",
+   "sotto": "anche se in media perde di più",
+   "colore": "rosso",
+   "parlato": "Qui rischia il novantadue per cento, anche se in media perde di più."
+  },
+  {
+   "tipo": "finale",
+   "grande": "Se vinciamo evitiamo il rischio. Se perdiamo lo cerchiamo.",
+   "domanda": "E tu, con un titolo in rosso?",
+   "parlato": "Quando vinciamo, evitiamo il rischio. Quando perdiamo, lo cerchiamo."
+  }
+ ]
+}

@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Voce narrante italiana gratis per i reel di @pillolediwallstreet (0 crediti, nessun account).
 
-  python3 voce.py prova "Testo con i numeri in lettere." uscita.wav [donna|uomo]
+  python3 voce.py prova "Testo con i numeri in lettere." uscita.wav [uomo|donna]
 
 Modello: Supertonic 3 di Supertone (codice MIT, modello OpenRAIL-M), 31 lingue, scaricato una volta
 per sessione dal registro npm (circa 190 MB con il controllo) e verificato con sha256. Ogni frase
 viene riascoltata da un riconoscitore (Whisper base) e rifatta se non si capisce.
+Voce della pagina: "uomo" (scelta da Luigi il 1/01/2027 dopo averne ascoltate altre: non cambiarla).
 Instagram vuole l'etichetta AI sui reel con voce generata: la mette chi programma il reel.
 """
 import base64, difflib, hashlib, io, json, os, re, subprocess, sys, tarfile, unicodedata, urllib.request
@@ -144,7 +145,7 @@ def ascolta(x, sr):
     return _motori()["asr"].recognize(y, sample_rate=16000, language="it")
 
 
-def parla(testo, chi="donna", velocita=1.08, soglia=0.86):
+def parla(testo, chi="uomo", velocita=1.08, soglia=0.86):
     """-> (campioni a 44100 Hz, somiglianza, testo riascoltato). Rifà la frase se non si capisce bene."""
     testo = controlla_testo(testo)
     if chi not in VOCI:
@@ -179,7 +180,7 @@ if __name__ == "__main__":
     if len(sys.argv) < 4 or sys.argv[1] != "prova":
         print(__doc__); sys.exit(2)
     try:
-        x, v, s = parla(sys.argv[2], sys.argv[4] if len(sys.argv) > 4 else "donna")
+        x, v, s = parla(sys.argv[2], sys.argv[4] if len(sys.argv) > 4 else "uomo")
     except VoceKO as e:
         print("VOCE NON DISPONIBILE:", e); sys.exit(1)
     import wave
