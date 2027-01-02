@@ -1,0 +1,15 @@
+{
+ "fonti": "ANSA (31/12/2026); Euronews e QuiFinanza (1/01/2027); Webnews (1/01/2027)",
+ "voce": "uomo",
+ "musica": 593,
+ "scene": [
+  {"tipo":"gancio","sopra":"In diverse banche","grande":"85 ore","sotto":"i soldi ci sono, l'app no","colore":"rosso",
+   "parlato":"In diverse banche l'app è spenta per ottantacinque ore."},
+  {"tipo":"numero","sopra":"La rete coinvolta","valore":5,"unita":" milioni","sotto":"utenti online serviti dalla rete CSE","colore":"oro","decimali":0,
+   "parlato":"La rete colpita serve cinque milioni di utenti."},
+  {"tipo":"elenco","titolo":"Fino al 4/01 ore 7","nota":"Non uguale in tutte le banche: controlla la tua.","voci":["Fermi: app e bonifici online","Attivi: carte","Attivi: prelievi al bancomat"],
+   "parlato":"Carte e bancomat funzionano, i bonifici online no."},
+  {"tipo":"finale","grande":"Avere i soldi non basta.","sotto":"Devi poterli usare.","domanda":"Tu hai un secondo modo di pagare?",
+   "parlato":"Tu hai un secondo modo di pagare?"}
+ ]
+}
